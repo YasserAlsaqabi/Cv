@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yasser Alsaqabi — HR</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, warm, professional — an HR specialist people trust.
+   IDEA: a hospital staff ID badge on a lanyard; the page is his badge and file.
+   PICTURE: large tilted staff badge (initials, role, ID strip, key numbers) hanging in the hero.
+   COLOUR and TYPE: deep teal field, pale mint support, coral accent; Cairo throughout.
+   LAYOUT: sticky nav, teal hero band with badge, timeline, skill groups, education, contact band. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f7faf9,#0a1716);--ink:light-dark(#10211f,#e6f1ee);--mute:light-dark(#4d6460,#9db6b1);
+--teal:#0b4f4a;--teal2:light-dark(#0b4f4a,#0f3d39);--mint:light-dark(#e3f1ed,#11302c);--line:light-dark(#cfe2dd,#1f403b);
+--coral:#ff6b4a;--card:light-dark(#ffffff,#102522)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Cairo,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.1;margin:0 0 28px;font-weight:800;text-wrap:balance}
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--teal2) 94%,transparent);backdrop-filter:blur(8px);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.mono{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800}
+.mono b{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;background:var(--coral);color:#fff;font-size:15px}
+.links{display:flex;gap:4px;margin-inline-start:auto;flex-wrap:wrap}
+.links a{text-decoration:none;padding:8px 12px;border-radius:8px;font-weight:600;font-size:15px;opacity:.9}
+.links a:hover{background:rgba(255,255,255,.12);opacity:1}
+.lang{font:inherit;font-weight:700;background:#fff;color:var(--teal);border:0;border-radius:999px;padding:8px 16px;min-height:40px;cursor:pointer}
+.lang:focus-visible,.btn:focus-visible,.links a:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+/* hero */
+.hero{background:var(--teal);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:auto -10% -40% auto;width:70vw;height:70vw;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.08),transparent 65%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,64px);align-items:center;position:relative}
+.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
+.pill i{width:9px;height:9px;border-radius:50%;background:#5ef0b0;box-shadow:0 0 0 4px rgba(94,240,176,.25)}
+h1{font-size:clamp(40px,6.5vw,68px);line-height:1.05;margin:18px 0 6px;font-weight:900;text-wrap:balance}
+.role{font-size:clamp(18px,2.2vw,22px);font-weight:700;color:#ffd2c6;margin:0 0 16px}
+.lead{max-width:60ch;font-size:17px;opacity:.92;margin:0 0 26px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:12px;font-weight:700;text-decoration:none;border:2px solid #fff;cursor:pointer;font:inherit;font-weight:700}
+.btn.p{background:var(--coral);border-color:var(--coral);color:#fff}
+.btn.g{background:transparent;color:#fff}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:32px;max-width:560px}
+.facts div{border-top:2px solid rgba(255,255,255,.25);padding-top:10px}
+.facts b{display:block;font-size:clamp(24px,3vw,32px);line-height:1.1;font-weight:900}
+.facts span{font-size:13px;opacity:.85}
+/* badge */
+.stage{display:flex;justify-content:center;padding-top:10px}
+.lanyard{position:relative;display:flex;flex-direction:column;align-items:center;animation:sway 6s ease-in-out infinite;transform-origin:top center}
+.strap{width:26px;height:110px;background:repeating-linear-gradient(180deg,var(--coral) 0 18px,#e85636 18px 20px);border-radius:3px}
+.clip{width:46px;height:26px;border-radius:8px;background:linear-gradient(#e9eeee,#aab5b4);margin-top:-4px;box-shadow:0 3px 0 rgba(0,0,0,.2)}
+.badge{width:min(320px,78vw);background:#fff;color:#10211f;border-radius:22px;margin-top:-6px;box-shadow:0 30px 60px rgba(0,0,0,.35),0 2px 0 rgba(255,255,255,.6) inset;overflow:hidden;transform:rotate(-3deg)}
+.badge .top{background:linear-gradient(135deg,#0e6a62,#0b4f4a);color:#fff;padding:18px 20px 46px;display:flex;justify-content:space-between;font-size:12px;font-weight:700}
+.badge .slot{width:54px;height:8px;border-radius:4px;background:rgba(0,0,0,.25)}
+.avatar{width:104px;height:104px;margin:-44px auto 0;border-radius:50%;background:linear-gradient(145deg,#ff8a6e,#ff6b4a);border:5px solid #fff;display:grid;place-items:center;color:#fff;font-weight:900;font-size:36px;box-shadow:0 8px 18px rgba(255,107,74,.35)}
+.badge .who{text-align:center;padding:10px 18px 4px}
+.badge .who b{display:block;font-size:22px;line-height:1.2}
+.badge .who span{font-size:14px;color:#4d6460;font-weight:600}
+.chips{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;padding:10px 16px}
+.chips em{font-style:normal;font-size:12px;font-weight:700;background:#e3f1ed;color:#0b4f4a;border-radius:999px;padding:3px 10px}
+.idrow{display:flex;justify-content:space-between;align-items:center;border-top:1px dashed #cfe2dd;margin:6px 16px 0;padding:12px 2px 16px;font-size:12px;color:#4d6460;font-weight:600}
+.bars{display:flex;gap:2px;height:28px;align-items:stretch}
+.bars i{background:#10211f;display:block}
+@keyframes sway{0%,100%{transform:rotate(1.5deg)}50%{transform:rotate(-1.5deg)}}
+@media(prefers-reduced-motion:reduce){.lanyard{animation:none}html{scroll-behavior:auto}}
+/* timeline */
+.tl{position:relative;display:grid;gap:22px}
+.tl::before{content:"";position:absolute;inset-block:8px;inset-inline-start:11px;width:2px;background:var(--line)}
+.job{position:relative;padding-inline-start:44px}
+.job::before{content:"";position:absolute;inset-inline-start:4px;top:8px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:4px solid var(--teal)}
+.job.now::before{border-color:var(--coral);background:var(--coral)}
+.jc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,2.5vw,26px)}
+.jh{display:flex;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;align-items:baseline}
+.jh h3{margin:0;font-size:21px;line-height:1.25;font-weight:800}
+.when{font-size:14px;font-weight:700;color:var(--coral);white-space:nowrap}
+.org{color:var(--mute);font-weight:600;margin:2px 0 10px;font-size:15px}
+.jc ul{margin:0;padding-inline-start:20px}
+.jc li{margin:4px 0}
+.jc li::marker{color:var(--coral)}
+/* skills */
+.mint{background:var(--mint)}
+.sk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.sg{background:var(--card);border-radius:18px;padding:22px;border:1px solid var(--line)}
+.sg h3{margin:0 0 14px;font-size:19px;font-weight:800}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{border:1.5px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:600;font-size:15px;background:var(--bg)}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px;align-items:center;font-weight:700}
+.tools span{background:var(--teal);color:#fff;border-radius:10px;padding:6px 14px}
+/* education */
+.edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.ec{border:1px solid var(--line);border-radius:18px;padding:22px;background:var(--card);display:flex;gap:16px;align-items:flex-start}
+.ec .yr{flex:none;width:64px;height:64px;border-radius:14px;background:var(--mint);color:var(--teal);display:grid;place-items:center;font-weight:900;font-size:17px}
+:root[data-theme=dark] .ec .yr{color:#7fe0cd}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .ec .yr{color:#7fe0cd}}
+.ec b{display:block;font-size:18px;line-height:1.3}
+.ec span{color:var(--mute);font-size:15px}
+.langs{margin-top:18px;color:var(--mute);font-weight:600}
+/* contact */
+.contact{background:var(--teal);color:#fff}
+.contact h2{margin-bottom:10px}
+.contact p{opacity:.9;max-width:56ch;margin:0 0 26px}
+.cl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ci{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:18px}
+.ci small{display:block;opacity:.75;font-weight:600}
+.ci a,.ci div{font-weight:800;font-size:17px;text-decoration:none;overflow-wrap:anywhere;direction:ltr;unicode-bidi:isolate}
+.ci .btn{min-height:40px;padding:0 14px;margin-top:10px;font-size:14px;border-width:1.5px}
+footer{background:var(--teal2);color:rgba(255,255,255,.75);font-size:14px;padding:18px max(5vw,16px);border-top:1px solid rgba(255,255,255,.12)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{text-decoration:none;font-weight:700}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.stage{order:-1}.strap{height:60px}}
+@media(max-width:700px){.links{display:none}.lang{margin-inline-start:auto}.badge{width:min(250px,70vw)}.avatar{width:80px;height:80px;font-size:28px}.strap{height:40px}.sk,.edu,.cl{grid-template-columns:1fr}}
+@media(max-width:420px){.facts{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.facts span{font-size:12px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="mono" href="#top"><b>YA</b><span id="navname">Yasser Alsaqabi</span></a>
+  <div class="links" id="links"></div>
+  <button class="lang" id="lang" type="button">عربي</button>
+</div></nav>
+
+<header class="hero band" id="top"><div class="wrap">
+  <div>
+    <span class="pill"><i></i><span id="avail"></span></span>
+    <h1 id="name"></h1>
+    <p class="role" id="role"></p>
+    <p class="lead" id="lead"></p>
+    <div class="ctas"><a class="btn p" href="#experience" id="cta1"></a><a class="btn g" href="#contact" id="cta2"></a></div>
+    <div class="facts" id="facts"></div>
+  </div>
+  <div class="stage" aria-hidden="true"><div class="lanyard">
+    <div class="strap"></div><div class="clip"></div>
+    <div class="badge">
+      <div class="top"><span id="bTop"></span><span class="slot"></span><span>HR</span></div>
+      <div class="avatar">YA</div>
+      <div class="who"><b id="bName"></b><span id="bRole"></span></div>
+      <div class="chips"><em>CIPD L5</em><em>Assoc CIPD</em><em>Oracle HR</em><em>Jisr</em></div>
+      <div class="idrow"><span id="bId"></span><span class="bars" id="bars"></span></div>
+    </div>
+  </div></div>
+</div></header>
+
+<main>
+<section class="band" id="experience"><div class="wrap">
+  <h2 id="hExp"></h2>
+  <div class="tl" id="tl"></div>
+</div></section>
+
+<section class="band mint" id="skills"><div class="wrap">
+  <h2 id="hSk"></h2>
+  <div class="sk" id="sk"></div>
+  <div class="tools"><span id="tLab" style="background:none;color:inherit;padding:0"></span><span>Oracle HR</span><span>Jisr</span><span>Qiwa</span></div>
+</div></section>
+
+<section class="band" id="education"><div class="wrap">
+  <h2 id="hEd"></h2>
+  <div class="edu" id="edu"></div>
+  <p class="langs" id="langs"></p>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+  <h2 id="hCo"></h2>
+  <p id="pCo"></p>
+  <div class="cl">
+    <div class="ci"><small id="lEm"></small><div>yaalsaqabi@gmail.com</div><button class="btn g" type="button" id="copy"></button></div>
+    <div class="ci"><small id="lPh"></small><a href="tel:+966552655676">+966 552 655 676</a></div>
+    <div class="ci"><small>LinkedIn</small><a href="https://www.linkedin.com/in/yasser-alsaqabi" target="_blank" rel="noopener">linkedin.com/in/yasser-alsaqabi</a></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span id="foot"></span><a href="#top" id="back"></a></div></footer>
+
+<script>
+{
+const T={
+en:{dir:'ltr',lang:'en',btn:'عربي',
+ nav:[['#experience','Experience'],['#skills','Skills'],['#education','Education'],['#contact','Contact']],
+ name:'Yasser Alsaqabi',avail:'Open to HR Business Partner roles',
+ role:'HR Specialist · Employee Relations & HR Operations',
+ lead:'CIPD Level 5 qualified HR professional with 3+ years in Employee Relations, Payroll and HR Operations — currently supporting around 1,300 employees at a leading private hospital, keeping HR processes accurate, fair and compliant with Saudi Labor Law.',
+ cta1:'See my experience',cta2:'Get in touch',
+ facts:[['1,300+','employees supported'],['3+','years in HR'],['CIPD','Level 5 · Assoc'],],
+ bTop:'STAFF · HUMAN RESOURCES',bRole:'Employee Relations Specialist',bId:'Member No. 89015156',
+ hExp:'Experience',
+ jobs:[
+  {now:1,t:'Employee Relations Specialist',o:'Dr. Sulaiman Al-Habib Hospital · Buraydah',w:'Oct 2023 – Present',b:[
+   'HR point of contact for around 1,300 employees and their line managers.',
+   'Resolve payroll, salary and end-of-service entitlement issues with payroll and finance — closing cases quickly and reducing escalations.',
+   'Advise managers on disciplinary procedures, conflict resolution and Saudi Labor Law for fair, compliant decisions.',
+   'Significantly reduced data entry time by streamlining and automating HR records.',
+   'Built consolidated HR reports and dashboards (promotions, salary changes, line manager changes, Qiwa updates) for management.',
+   'Coordinate engagement programs and feedback initiatives; contribute to policies that support satisfaction and retention.']},
+  {t:'Payroll Specialist',o:'Jouna Factory · Buraydah',w:'Feb 2023 – Aug 2023',b:[
+   'Monitored attendance for 350+ employees, ensuring payroll accuracy and compliance.',
+   'Processed final settlements, clearances and exit procedures.',
+   'Coordinated interviews, onboarded new hires into the HR system and prepared weekly schedules.']},
+  {t:'Customer Service Officer',o:'MUVI Cinema · Buraydah',w:'May 2021 – Feb 2023',b:[
+   'Managed employee system registration and sent weekly attendance reports to head office.',
+   'Linked head office and site employees while serving 1,000+ customers daily.']},
+  {t:'Supervisor',o:'Mhab Food Company · Riyadh',w:'Jan 2020 – Jan 2021',b:[
+   'Supervised and trained staff; oversaw daily operations, inventory and service quality.',
+   'Ensured compliance with company policies, health regulations and safety standards.']}],
+ hSk:'Skills',tLab:'Systems:',
+ sk:[['Technical',['Employee Relations & Grievance Handling','Payroll & Entitlements','Saudi Labor Law & Qiwa','HR Data, Reporting & Dashboards','HRIS (Oracle HR, Jisr)','HR Operations & Process Improvement']],
+     ['Professional',['Advising Line Managers','Stakeholder Management','Conflict Resolution','Negotiation','Decision Making','Emotional Intelligence']]],
+ hEd:'Education & certifications',
+ edu:[['2025','CIPD Level 5 Diploma in Human Resource Management','CIPD Associate Member (Assoc CIPD) · No. 89015156'],
+      ['2024','Bachelor’s in Human Resources Management','Buraydah College · Buraydah'],
+      ['2020','Diploma in Human Resources Management','Qassim University · Buraydah']],
+ langs:'Languages: Arabic (native) · English (proficient)',
+ hCo:'Let’s talk HR',pCo:'Looking to grow into an HR Business Partner role. Happy to connect about opportunities, collaborations or HR operations.',
+ lEm:'Email',lPh:'Phone',copy:'Copy email',copied:'Copied ✓',foot:'© 2026 Yasser Alsaqabi · Riyadh, Saudi Arabia',back:'Back to top ↑'},
+ar:{dir:'rtl',lang:'ar',btn:'English',
+ nav:[['#experience','الخبرات'],['#skills','المهارات'],['#education','التعليم'],['#contact','التواصل']],
+ name:'ياسر الصقعبي',avail:'متاح لفرص شريك أعمال الموارد البشرية',
+ role:'أخصائي موارد بشرية · علاقات الموظفين وعمليات الموارد البشرية',
+ lead:'أخصائي موارد بشرية حاصل على CIPD المستوى الخامس، بخبرة تتجاوز 3 سنوات في علاقات الموظفين والرواتب وعمليات الموارد البشرية. أدعم حاليًا قرابة 1,300 موظف في مستشفى خاص رائد، وأحرص على دقة الإجراءات وعدالتها وتوافقها مع نظام العمل السعودي.',
+ cta1:'استعرض خبراتي',cta2:'تواصل معي',
+ facts:[['+1,300','موظف أدعمهم'],['+3','سنوات في الموارد البشرية'],['CIPD','المستوى الخامس · عضو']],
+ bTop:'موظف · الموارد البشرية',bRole:'أخصائي علاقات موظفين',bId:'رقم العضوية 89015156',
+ hExp:'الخبرات العملية',
+ jobs:[
+  {now:1,t:'أخصائي علاقات موظفين',o:'مستشفى د. سليمان الحبيب · بريدة',w:'أكتوبر 2023 – حتى الآن',b:[
+   'نقطة التواصل في الموارد البشرية لقرابة 1,300 موظف ومدرائهم المباشرين.',
+   'معالجة مشكلات الرواتب والمستحقات ونهاية الخدمة بالتنسيق مع الرواتب والمالية، وإغلاق الحالات بسرعة وتقليل التصعيد.',
+   'تقديم المشورة للمدراء في الإجراءات التأديبية وحل النزاعات ونظام العمل السعودي لضمان قرارات عادلة ومتوافقة.',
+   'تقليص وقت إدخال البيانات بشكل ملحوظ عبر تنظيم سجلات الموارد البشرية وأتمتتها.',
+   'بناء تقارير ولوحات معلومات موحدة (الترقيات، تغييرات الرواتب، تغيير المدير المباشر، تحديثات قوى) لدعم قرارات الإدارة.',
+   'تنسيق برامج المشاركة ومبادرات قياس الرأي، والمساهمة في سياسات تدعم رضا الموظفين واستبقاءهم.']},
+  {t:'أخصائي رواتب',o:'مصنع جونة · بريدة',w:'فبراير 2023 – أغسطس 2023',b:[
+   'متابعة حضور أكثر من 350 موظفًا لضمان دقة الرواتب وتوافقها.',
+   'إعداد التسويات النهائية وإخلاءات الطرف وإجراءات إنهاء الخدمة.',
+   'تنسيق المقابلات وتهيئة الموظفين الجدد في النظام، وإعداد جداول العمل الأسبوعية.']},
+  {t:'موظف خدمة عملاء',o:'موفي سينما · بريدة',w:'مايو 2021 – فبراير 2023',b:[
+   'تسجيل الموظفين في النظام ورفع تقارير الحضور الأسبوعية للمكتب الرئيسي.',
+   'حلقة وصل بين المكتب الرئيسي وموظفي الموقع مع خدمة أكثر من 1,000 عميل يوميًا.']},
+  {t:'مشرف',o:'شركة مهاب للأغذية · الرياض',w:'يناير 2020 – يناير 2021',b:[
+   'الإشراف على الموظفين وتدريبهم ومتابعة العمليات اليومية والمخزون وجودة الخدمة.',
+   'ضمان الالتزام بسياسات الشركة والاشتراطات الصحية ومعايير السلامة.']}],
+ hSk:'المهارات',tLab:'الأنظمة:',
+ sk:[['مهارات فنية',['علاقات الموظفين ومعالجة التظلمات','الرواتب والمستحقات','نظام العمل السعودي ومنصة قوى','بيانات وتقارير ولوحات الموارد البشرية','أنظمة HRIS (Oracle HR، جسر)','عمليات الموارد البشرية وتحسين الإجراءات']],
+     ['مهارات مهنية',['تقديم المشورة للمدراء','إدارة أصحاب المصلحة','حل النزاعات','التفاوض','اتخاذ القرار','الذكاء العاطفي']]],
+ hEd:'التعليم والشهادات',
+ edu:[['2025','دبلوم CIPD المستوى الخامس في إدارة الموارد البشرية','عضو مشارك في CIPD · رقم 89015156'],
+      ['2024','بكالوريوس إدارة الموارد البشرية','كلية بريدة · بريدة'],
+      ['2020','دبلوم إدارة الموارد البشرية','جامعة القصيم · بريدة']],
+ langs:'اللغات: العربية (اللغة الأم) · الإنجليزية (إجادة جيدة)',
+ hCo:'خلنا نتكلم موارد بشرية',pCo:'أطمح للنمو نحو دور شريك أعمال الموارد البشرية، ويسعدني التواصل بخصوص الفرص والتعاون.',
+ lEm:'البريد الإلكتروني',lPh:'الجوال',copy:'نسخ البريد',copied:'تم النسخ ✓',foot:'© 2026 ياسر الصقعبي · الرياض، المملكة العربية السعودية',back:'العودة للأعلى ↑'}
+};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let cur='en';
+$('bars').innerHTML=[3,1,2,1,3,2,1,1,3,1,2,3,1,2,1,3,1,2].map(w=>`<i style="width:${w}px"></i><span style="width:${(w%2)+1}px"></span>`).join('');
+function render(k){
+  const d=T[k];cur=k;
+  document.documentElement.lang=d.lang;document.documentElement.dir=d.dir;
+  $('lang').textContent=d.btn;
+  $('links').innerHTML=d.nav.map(([h,l])=>`<a href="${h}">${esc(l)}</a>`).join('');
+  for(const id of ['avail','name','role','lead','cta1','cta2','bTop','bRole','bId','hExp','hSk','tLab','hEd','langs','hCo','pCo','lEm','lPh','copy','foot','back'])
+    $(id).textContent=d[id==='bName'?'name':id];
+  $('navname').textContent=d.name;$('bName').textContent=d.name;
+  $('facts').innerHTML=d.facts.map(([n,l])=>`<div><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join('');
+  $('tl').innerHTML=d.jobs.map(j=>`<article class="job${j.now?' now':''}"><div class="jc"><div class="jh"><h3>${esc(j.t)}</h3><span class="when">${esc(j.w)}</span></div><p class="org">${esc(j.o)}</p><ul>${j.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></article>`).join('');
+  $('sk').innerHTML=d.sk.map(([h,a])=>`<div class="sg"><h3>${esc(h)}</h3><div class="tags">${a.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div>`).join('');
+  $('edu').innerHTML=d.edu.map(([y,t,s])=>`<div class="ec"><div class="yr">${esc(y)}</div><div><b>${esc(t)}</b><span>${esc(s)}</span></div></div>`).join('');
+  document.title=k==='ar'?'ياسر الصقعبي — موارد بشرية':'Yasser Alsaqabi — HR';
+  try{localStorage.setItem('cvlang',k)}catch(e){}
+}
+$('lang').addEventListener('click',()=>render(cur==='en'?'ar':'en'));
+$('copy').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText('yaalsaqabi@gmail.com');$('copy').textContent=T[cur].copied;setTimeout(()=>$('copy').textContent=T[cur].copy,1800)}catch(e){$('copy').textContent='yaalsaqabi@gmail.com'}
+});
+let start='en';try{start=localStorage.getItem('cvlang')||'en'}catch(e){}
+render(start==='ar'?'ar':'en');
+}
+</script>
+</body>
+</html>
