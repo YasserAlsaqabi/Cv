@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yasser Alsaqabi — HR File</title>
+<meta name="description" content="Yasser Alsaqabi — HR Specialist. Employee Relations, Payroll, Saudi Labor Law. CIPD Level 5.">
+<meta name="theme-color" content="#1f3bff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900;1000&display=swap" rel="stylesheet">
+<style>
+/* VOICE: bold, modern, confident — an HR pro's personnel file, opened.
+   IDEA: the HR desk — payslips, contracts, certificates, case tickets and folder tabs.
+   PICTURE: a fanned stack of HR documents (contract, payslip, certificate, ID) in the hero; flip business card at the end.
+   COLOUR and TYPE: cobalt blue fields, white paper, sunflower accent, ink; Cairo at heavy weights.
+   LAYOUT: cobalt hero + ticker, giant numbers, bento toolkit, case-flow stepper, folder-tab experience, credentials, card. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f2f3ff,#090b20);--paper:light-dark(#ffffff,#13163a);--ink:light-dark(#0e1130,#eceeff);--mute:light-dark(#575c86,#a3a8d6);
+--line:light-dark(#dfe2ff,#252a5c);--blue:#1f3bff;--blue2:#142ad1;--sun:#ffd23f;--pink:#ff5d8f;--soft:light-dark(#e6e9ff,#1a1e4a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 Cairo,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
+svg.i{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:1200px;margin:0 auto}
+.band{padding:clamp(60px,8vw,110px) max(5vw,16px)}
+.kick{display:inline-block;background:var(--sun);color:#0e1130;font-weight:900;font-size:14px;border-radius:8px;padding:2px 12px;margin-bottom:12px;transform:rotate(-2deg)}
+h2{font-size:clamp(32px,5vw,54px);line-height:1.05;margin:0 0 14px;font-weight:900;text-wrap:balance}
+.sub{color:var(--mute);max-width:60ch;margin:0 0 44px;font-size:17px}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--blue) 94%,transparent);backdrop-filter:blur(10px);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:12px;padding:10px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:17px}
+.logo b{width:40px;height:40px;border-radius:50%;background:var(--sun);color:#0e1130;display:grid;place-items:center;font-size:15px}
+.links{display:flex;gap:2px;margin-inline-start:auto}
+.links a{text-decoration:none;padding:8px 12px;border-radius:999px;font-weight:700;font-size:15px}
+.links a:hover{background:rgba(255,255,255,.14)}
+.lang{font:inherit;font-weight:900;background:#0e1130;color:#fff;border:0;border-radius:999px;padding:0 18px;min-height:42px;cursor:pointer}
+/* hero */
+.hero{background:var(--blue);color:#fff;position:relative;overflow:hidden;padding-bottom:clamp(60px,7vw,90px)}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px) 0 0/100% 34px;pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(30px,5vw,70px);align-items:center;position:relative}
+.file{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:14px;background:rgba(0,0,0,.18);border-radius:10px;padding:6px 14px}
+.file i{font-style:normal;background:var(--sun);color:#0e1130;border-radius:6px;padding:0 8px;font-weight:900}
+h1{font-size:clamp(46px,7.6vw,96px);line-height:.98;margin:20px 0 14px;font-weight:1000;letter-spacing:-.02em}
+h1 span{display:block;color:var(--sun)}
+.role{font-size:clamp(18px,2.2vw,23px);font-weight:800;margin:0 0 16px}
+.lead{max-width:56ch;font-size:17px;color:rgba(255,255,255,.88);margin:0 0 28px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 26px;border-radius:999px;font:inherit;font-weight:900;text-decoration:none;cursor:pointer;border:2px solid transparent}
+.btn.s{background:var(--sun);color:#0e1130;box-shadow:0 6px 0 #c99d10}
+.btn.s:active{transform:translateY(3px);box-shadow:0 3px 0 #c99d10}
+.btn.o{border-color:#fff;color:#fff}
+/* doc stack */
+.stack{position:relative;height:clamp(380px,42vw,500px);max-width:520px;width:100%;margin:0 auto}
+.doc{position:absolute;background:#fff;color:#0e1130;border-radius:16px;box-shadow:0 30px 50px rgba(5,10,60,.35);padding:18px;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.doc h4{margin:0 0 10px;font-size:13px;font-weight:900;color:var(--blue);display:flex;justify-content:space-between;gap:8px}
+.ln{height:8px;border-radius:4px;background:#e6e9ff;margin:7px 0}
+.d1{width:62%;height:74%;left:4%;top:6%;transform:rotate(-9deg)}
+.d2{width:60%;height:66%;right:2%;top:2%;transform:rotate(7deg)}
+.d3{width:66%;height:60%;left:17%;top:30%;transform:rotate(-1deg)}
+.d4{width:44%;left:56%;top:58%;transform:rotate(10deg);padding:14px;background:var(--sun)}
+.stack:hover .d1{transform:rotate(-14deg) translate(-16px,-6px)}
+.stack:hover .d2{transform:rotate(12deg) translate(16px,-10px)}
+.stack:hover .d4{transform:rotate(16deg) translate(10px,10px)}
+.sig{width:120px;height:40px;margin-top:8px}
+.prow{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12.5px;font-weight:700;border-bottom:1px dashed #dfe2ff;padding:7px 0}
+.prow .ln{flex:1;margin:0}
+.prow.t{border:0;font-weight:900;font-size:13.5px}
+.prow.t .ln{background:var(--sun);height:12px}
+.stamp{position:absolute;inset-inline-end:16px;bottom:16px;border:3px solid var(--pink);color:var(--pink);font-weight:1000;font-size:15px;border-radius:8px;padding:0 10px;transform:rotate(-12deg);opacity:.9}
+.idc{display:flex;gap:10px;align-items:center}
+.idc .av{width:46px;height:46px;border-radius:12px;background:#0e1130;color:var(--sun);display:grid;place-items:center;font-weight:900}
+.idc b{display:block;font-size:14px;line-height:1.2}.idc small{font-size:11.5px;font-weight:700}
+.bc{display:flex;gap:2px;height:22px;margin-top:10px}.bc i{background:#0e1130}
+/* ticker */
+.ticker{background:var(--sun);color:#0e1130;overflow:hidden;border-block:3px solid #0e1130;direction:ltr}
+.track{display:flex;gap:0;width:max-content;animation:tick 38s linear infinite}
+.track span{font-weight:900;font-size:clamp(18px,2.4vw,26px);padding:12px 22px;white-space:nowrap;display:flex;align-items:center;gap:22px}
+.track span::after{content:"✦";font-size:.7em}
+@keyframes tick{to{transform:translateX(-50%)}}
+/* numbers */
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:3px solid var(--ink)}
+.num{padding:26px 20px 10px 0;border-inline-end:1px solid var(--line)}
+[dir=rtl] .num{padding:26px 0 10px 20px}
+.num:last-child{border:0}
+.num b{display:block;font-size:clamp(38px,5.2vw,68px);line-height:1;font-weight:1000;color:var(--blue);letter-spacing:-.02em}
+:root[data-theme=dark] .num b{color:#8d9bff}
+.num span{display:block;font-weight:700;color:var(--mute);margin-top:8px;font-size:15px;line-height:1.45}
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:minmax(200px,auto);gap:16px}
+.tile{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:24px;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.tile h3{margin:0 0 6px;font-size:21px;line-height:1.25;font-weight:900}
+.tile p{margin:0;color:var(--mute);font-size:15px;line-height:1.6;max-width:42ch}
+.tile .art{margin-top:auto;padding-top:18px}
+.t1{grid-column:span 4;background:var(--blue);color:#fff;border:0}.t1 p{color:rgba(255,255,255,.85)}
+.t2{grid-column:span 2;background:var(--sun);color:#0e1130;border:0}.t2 p{color:#3b3d5c}
+.t3,.t4,.t5{grid-column:span 2}
+.t6{grid-column:span 6;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:24px;align-items:center}
+.chatw{display:grid;gap:8px;max-width:420px}
+.bub{background:rgba(255,255,255,.14);border-radius:16px 16px 16px 4px;padding:8px 14px;font-weight:700;font-size:14px;width:fit-content}
+.bub.r{background:#fff;color:#0e1130;border-radius:16px 16px 4px 16px;justify-self:end}
+[dir=rtl] .bub{border-radius:16px 16px 4px 16px}[dir=rtl] .bub.r{border-radius:16px 16px 16px 4px}
+.scl{width:100%;max-width:220px;height:auto;display:block}
+.minib{display:flex;align-items:flex-end;gap:8px;height:90px}
+.minib i{flex:1;border-radius:8px 8px 3px 3px;background:var(--soft)}
+.minib i.h{background:var(--blue)}
+.pz{display:grid;grid-template-columns:repeat(3,44px);gap:6px}
+.pz i{height:44px;border-radius:10px;background:var(--soft)}
+.pz i.f{background:var(--pink)}.pz i.b{background:var(--blue)}
+.sysl{display:flex;gap:10px;flex-wrap:wrap}
+.sysl span{display:flex;align-items:center;gap:10px;background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:10px 14px;font-weight:800}
+.sysl b{width:34px;height:34px;border-radius:9px;background:var(--ink);color:var(--sun);display:grid;place-items:center;font-size:13px}
+/* case flow */
+.dark{background:#0e1130;color:#eceeff}
+.dark .sub{color:#a3a8d6}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;counter-reset:s;position:relative}
+.fs{position:relative;background:#171b45;border:1px solid #2b3170;border-radius:22px;padding:22px 18px}
+.fs::before{counter-increment:s;content:counter(s);position:absolute;inset-inline-end:16px;top:12px;font-size:40px;font-weight:1000;color:#252a5c;line-height:1}
+.fs .ic{width:52px;height:52px;border-radius:50%;background:var(--sun);color:#0e1130;display:grid;place-items:center;margin-bottom:14px}
+.fs b{display:block;font-size:17px;line-height:1.35}
+.fs span{display:block;font-size:14px;color:#a3a8d6;margin-top:4px;line-height:1.6}
+.fs:not(:last-child)::after{content:"";position:absolute;top:44px;inset-inline-end:-14px;width:14px;height:3px;background:var(--sun)}
+.ticket{margin-top:28px;display:flex;gap:14px;flex-wrap:wrap;align-items:center;background:#171b45;border:1.5px dashed #3a4190;border-radius:18px;padding:16px 20px;font-weight:700}
+.ticket em{font-style:normal;background:#22e39a;color:#06281a;border-radius:999px;padding:2px 12px;font-weight:900;font-size:13px}
+/* folder tabs */
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-top:6px;scrollbar-width:none}
+.tab{flex:none;font:inherit;font-weight:800;font-size:15px;color:var(--ink);background:var(--soft);border:0;border-radius:16px 16px 0 0;padding:12px 20px 14px;cursor:pointer;display:flex;flex-direction:column;align-items:flex-start;line-height:1.3;min-height:44px}
+.tab small{font-weight:700;color:var(--mute);font-size:12.5px}
+.tab[aria-selected=true]{background:var(--paper);box-shadow:0 -4px 0 var(--blue) inset}
+.tab[aria-selected=true] small{color:var(--blue)}
+.folder{background:var(--paper);border-radius:0 24px 24px 24px;padding:clamp(22px,3.4vw,40px);border:1px solid var(--line);border-top:0;position:relative;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
+[dir=rtl] .folder{border-radius:24px 0 24px 24px}
+.folder h3{margin:0;font-size:clamp(24px,3vw,32px);line-height:1.15;font-weight:900}
+.folder .co{font-weight:800;color:var(--blue);margin:4px 0 16px}
+:root[data-theme=dark] .folder .co{color:#8d9bff}
+.folder ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.folder li{display:flex;gap:12px;align-items:flex-start}
+.folder li::before{content:"";flex:none;width:20px;height:20px;margin-top:4px;border-radius:6px;background:var(--sun) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230e1130' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12 4 4 8-8'/%3E%3C/svg%3E") center/14px no-repeat}
+.side{background:var(--bg);border-radius:18px;padding:20px;align-self:start;display:grid;gap:14px}
+.side div small{display:block;color:var(--mute);font-weight:700;font-size:13px}
+.side div b{font-size:16px}
+.side .tg{display:flex;flex-wrap:wrap;gap:6px}
+.side .tg span{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:13px;font-weight:800}
+.badge-now{display:inline-block;background:#22e39a;color:#06281a;font-weight:900;font-size:12.5px;border-radius:999px;padding:1px 12px;margin-inline-start:8px;vertical-align:middle}
+/* skills */
+.skw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.skc{border-radius:26px;padding:28px}
+.skc.a{background:var(--blue);color:#fff}.skc.b{background:var(--paper);border:1px solid var(--line)}
+.skc h3{margin:0 0 18px;font-size:22px;font-weight:900}
+.skc ol{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.skc li{display:flex;align-items:center;gap:12px;font-weight:800;font-size:16px;border-bottom:1px solid rgba(255,255,255,.2);padding-bottom:10px}
+.skc.b li{border-color:var(--line)}
+.skc li:last-child{border:0;padding:0}
+.skc li i{font-style:normal;flex:none;width:30px;height:30px;border-radius:9px;background:var(--sun);color:#0e1130;display:grid;place-items:center;font-size:13px;font-weight:900}
+.skc.b li i{background:var(--soft);color:var(--blue)}
+/* credentials */
+.crw{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:20px}
+.certf{background:var(--paper);border-radius:26px;padding:clamp(26px,3.5vw,44px);border:1px solid var(--line);position:relative;overflow:hidden}
+.certf::after{content:"";position:absolute;inset:12px;border:2px solid var(--soft);border-radius:18px;pointer-events:none}
+.ribbon{position:absolute;inset-inline-end:34px;top:-6px;width:84px}
+.certf small{color:var(--blue);font-weight:900}
+:root[data-theme=dark] .certf small{color:#8d9bff}
+.certf h3{font-size:clamp(24px,3vw,34px);line-height:1.15;margin:8px 0 12px;font-weight:1000;max-width:14em;padding-inline-end:100px}
+.certf p{color:var(--mute);margin:0 0 18px;max-width:46ch}
+.certf .m{display:flex;gap:8px;flex-wrap:wrap;position:relative;z-index:1}
+.certf .m span{background:var(--sun);color:#0e1130;border-radius:10px;padding:4px 12px;font-weight:900;font-size:14px}
+.books{display:grid;gap:14px}
+.book{display:flex;align-items:stretch;background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.book .sp{flex:none;width:76px;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:1000;font-size:18px;writing-mode:vertical-rl;transform:rotate(180deg)}
+.book:nth-child(2) .sp{background:var(--pink)}
+.book div{padding:18px}
+.book b{display:block;font-size:17px;line-height:1.35}.book span{color:var(--mute);font-size:14.5px}
+.lng{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.lng span{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:800}
+.lng i{font-style:normal;color:var(--mute);font-weight:700}
+/* contact card */
+.contact{background:var(--blue);color:#fff;position:relative;overflow:hidden}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.contact .sub{color:rgba(255,255,255,.85);margin-bottom:22px}
+.flip{perspective:1400px;width:100%;max-width:460px;aspect-ratio:1.7;margin:0 auto;cursor:pointer;background:none;border:0;padding:0;font:inherit;color:inherit}
+.inner{position:relative;width:100%;height:100%;transition:transform .8s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}
+.flip.on .inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;border-radius:22px;backface-visibility:hidden;padding:clamp(18px,3vw,28px);display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 30px 60px rgba(5,10,60,.4);text-align:start}
+.front{background:#0e1130;color:#fff}
+.front .t{display:flex;justify-content:space-between;align-items:center}
+.front .t b{width:44px;height:44px;border-radius:50%;background:var(--sun);color:#0e1130;display:grid;place-items:center;font-weight:900}
+.front .t small{font-weight:800;color:#a3a8d6;font-size:13px}
+.front h4{margin:0;font-size:clamp(22px,3.4vw,30px);line-height:1.15;font-weight:1000}
+.front p{margin:0;color:var(--sun);font-weight:800;font-size:14.5px}
+.back{background:var(--sun);color:#0e1130;transform:rotateY(180deg);justify-content:center;gap:10px}
+.back div{display:flex;gap:10px;align-items:center;font-weight:900;font-size:clamp(14px,2vw,16.5px);direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere}
+.back svg.i{width:22px;height:22px}
+.hint{display:block;text-align:center;margin-top:14px;color:rgba(255,255,255,.75);font-weight:700;font-size:14px}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.acts .btn{min-height:46px}
+footer{background:#0e1130;color:#a3a8d6;font-size:14px;padding:20px max(5vw,16px)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:#fff;font-weight:800;text-decoration:none}
+@media(max-width:980px){.hero .wrap,.contact .wrap,.crw{grid-template-columns:1fr}.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.t1,.t6{grid-column:span 2}.t2,.t3,.t4,.t5{grid-column:span 1}.t6{grid-template-columns:1fr}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.fs::after{display:none}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.num:nth-child(2){border:0}}
+@media(max-width:760px){.links{display:none}.lang{margin-inline-start:auto}.folder{grid-template-columns:1fr}}
+@media(max-width:600px){.bento,.skw{grid-template-columns:1fr}.t1,.t2,.t3,.t4,.t5,.t6{grid-column:span 1}.flow{grid-template-columns:1fr}.stack{height:360px}.doc{padding:12px}.d4{width:52%;left:46%}.certf h3{padding-inline-end:70px}.ribbon{width:60px;inset-inline-end:20px}}
+@media(prefers-reduced-motion:reduce){.track{animation:none}.inner,.doc{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="inbox" viewBox="0 0 24 24"><path d="M3 13h5l1.5 3h5L16 13h5"/><path d="M5.5 5h13L21 13v6H3v-6z"/></symbol>
+ <symbol id="link" viewBox="0 0 24 24"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="m8.7 10.6 6.6-3.2M8.7 13.4l6.6 3.2"/></symbol>
+ <symbol id="scale" viewBox="0 0 24 24"><path d="M12 3v17M6 21h12M4 7h16"/><path d="M7 7 4 14a3 3 0 0 0 6 0zM17 7l-3 7a3 3 0 0 0 6 0z"/></symbol>
+ <symbol id="check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></symbol>
+ <symbol id="chart" viewBox="0 0 24 24"><path d="M4 4v16h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></symbol>
+ <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></symbol>
+ <symbol id="phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="in" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2.5 2.5 0 0 1 5 0v4M12 10v7"/></symbol>
+</svg>
+
+<nav><div class="wrap">
+ <a class="logo" href="#top"><b>YA</b><span data-k="name"></span></a>
+ <div class="links" id="links"></div>
+ <button class="lang" id="lang" type="button"></button>
+</div></nav>
+
+<header class="hero band" id="top"><div class="wrap">
+ <div>
+  <span class="file"><i>HR</i><span data-k="file"></span></span>
+  <h1><span data-k="n1" style="color:#fff"></span><span data-k="n2"></span></h1>
+  <p class="role" data-k="role"></p>
+  <p class="lead" data-k="lead"></p>
+  <div class="ctas"><a class="btn s" href="#experience" data-k="cta1"></a><a class="btn o" href="#contact" data-k="cta2"></a></div>
+ </div>
+ <div class="stack" aria-hidden="true">
+  <div class="doc d1"><h4><span data-k="dc1"></span><span>✎</span></h4><div class="ln"></div><div class="ln" style="width:90%"></div><div class="ln" style="width:75%"></div><div class="ln"></div><div class="ln" style="width:60%"></div><div class="ln" style="width:85%"></div>
+   <svg class="sig" viewBox="0 0 120 40"><path d="M4 30c10-18 18-22 20-12s-6 16 2 10 14-22 20-14-2 14 8 8 12-10 18-6 10 4 20-2 14-4 22 0" fill="none" stroke="#1f3bff" stroke-width="2.4" stroke-linecap="round"/></svg></div>
+  <div class="doc d2"><h4><span>CIPD</span><span>L5</span></h4>
+   <svg viewBox="0 0 100 100" width="70" height="70" style="display:block;margin:8px auto"><circle cx="50" cy="50" r="44" fill="#ffd23f"/><circle cx="50" cy="50" r="36" fill="none" stroke="#0e1130" stroke-width="1.6" stroke-dasharray="3 4"/><path d="m36 50 10 10 18-20" fill="none" stroke="#0e1130" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+   <div class="ln" style="width:70%;margin-inline:auto"></div><div class="ln" style="width:50%;margin-inline:auto"></div></div>
+  <div class="doc d3"><h4><span data-k="dc3"></span><span>SAR</span></h4>
+   <div class="prow"><span data-k="p1"></span><span class="ln"></span></div>
+   <div class="prow"><span data-k="p2"></span><span class="ln" style="max-width:60%"></span></div>
+   <div class="prow"><span data-k="p3"></span><span class="ln" style="max-width:40%"></span></div>
+   <div class="prow t"><span data-k="p4"></span><span class="ln"></span></div>
+   <span class="stamp" data-k="paid"></span></div>
+  <div class="doc d4"><div class="idc"><span class="av">YA</span><div><b data-k="name"></b><small data-k="idr"></small></div></div><div class="bc" id="bc"></div></div>
+ </div>
+</div></header>
+
+<div class="ticker" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<main>
+<section class="band" id="numbers"><div class="wrap">
+ <span class="kick" data-k="nK"></span><h2 data-k="nH"></h2><p class="sub" data-k="nS"></p>
+ <div class="nums" id="nums"></div>
+</div></section>
+
+<section class="band" id="toolkit" style="padding-top:0"><div class="wrap">
+ <span class="kick" data-k="bK"></span><h2 data-k="bH"></h2><p class="sub" data-k="bS"></p>
+ <div class="bento">
+  <article class="tile t1"><h3 data-k="b1t"></h3><p data-k="b1p"></p><div class="art"><div class="chatw"><span class="bub" data-k="ch1"></span><span class="bub r" data-k="ch2"></span><span class="bub" data-k="ch3"></span></div></div></article>
+  <article class="tile t2"><h3 data-k="b2t"></h3><p data-k="b2p"></p><div class="art"><svg class="scl" viewBox="0 0 220 120" aria-hidden="true"><path d="M110 14v96M60 112h100M30 34h160" stroke="#0e1130" stroke-width="5" stroke-linecap="round"/><path d="M50 34 30 76h40zM170 34l-20 42h40z" fill="none" stroke="#0e1130" stroke-width="3.5" stroke-linejoin="round"/><path d="M30 76a20 12 0 0 0 40 0zM150 76a20 12 0 0 0 40 0z" fill="#0e1130"/><circle cx="110" cy="14" r="9" fill="#1f3bff"/></svg></div></article>
+  <article class="tile t3"><h3 data-k="b3t"></h3><p data-k="b3p"></p><div class="art"><div class="minib"><i style="height:38%"></i><i style="height:55%"></i><i class="h" style="height:72%"></i><i style="height:48%"></i><i class="h" style="height:92%"></i></div></div></article>
+  <article class="tile t4"><h3 data-k="b4t"></h3><p data-k="b4p"></p><div class="art"><div class="prow" style="border-color:var(--line)"><span data-k="p1"></span><span class="ln" style="background:var(--soft)"></span></div><div class="prow" style="border-color:var(--line)"><span data-k="eos"></span><span class="ln" style="background:var(--soft);max-width:55%"></span></div><div class="prow t"><span data-k="p4"></span><span class="ln"></span></div></div></article>
+  <article class="tile t5"><h3 data-k="b5t"></h3><p data-k="b5p"></p><div class="art"><div class="pz"><i class="b"></i><i></i><i class="f"></i><i></i><i class="b"></i><i></i><i class="f"></i><i></i><i class="b"></i></div></div></article>
+  <article class="tile t6"><div><h3 data-k="b6t"></h3><p data-k="b6p"></p></div><div class="sysl"><span><b>OR</b>Oracle HR</span><span><b>JS</b><span data-k="jisr" style="all:unset"></span></span><span><b>QW</b><span data-k="qiwa" style="all:unset"></span></span></div></article>
+ </div>
+</div></section>
+
+<section class="band dark" id="cases"><div class="wrap">
+ <span class="kick" data-k="fK"></span><h2 data-k="fH"></h2><p class="sub" data-k="fS"></p>
+ <div class="flow" id="flow"></div>
+ <div class="ticket"><span>#ER-CASE</span><em data-k="closed"></em><span data-k="tk"></span></div>
+</div></section>
+
+<section class="band" id="experience"><div class="wrap">
+ <span class="kick" data-k="xK"></span><h2 data-k="xH"></h2><p class="sub" data-k="xS"></p>
+ <div class="tabs" role="tablist" id="tabs"></div>
+ <div class="folder" role="tabpanel" id="folder"></div>
+</div></section>
+
+<section class="band" id="skills" style="padding-top:0"><div class="wrap">
+ <span class="kick" data-k="sK"></span><h2 data-k="sH"></h2><p class="sub" data-k="sS"></p>
+ <div class="skw" id="skw"></div>
+</div></section>
+
+<section class="band" id="credentials" style="padding-top:0"><div class="wrap">
+ <span class="kick" data-k="cK"></span><h2 data-k="cH"></h2><p class="sub" data-k="cS"></p>
+ <div class="crw">
+  <div class="certf">
+   <svg class="ribbon" viewBox="0 0 84 130" aria-hidden="true"><path d="M14 0h56v124l-28-20-28 20z" fill="#1f3bff"/><circle cx="42" cy="52" r="26" fill="#ffd23f"/><text x="42" y="58" text-anchor="middle" font-family="Cairo" font-weight="900" font-size="16" fill="#0e1130">L5</text></svg>
+   <small data-k="ceY"></small><h3 data-k="ceT"></h3><p data-k="ceP"></p>
+   <div class="m"><span>Assoc CIPD</span><span data-k="ceN"></span></div>
+  </div>
+  <div class="books" id="books"></div>
+ </div>
+ <div class="lng" id="lng"></div>
+</div></section>
+
+<section class="band contact" id="contact"><div class="wrap">
+ <div>
+  <span class="kick" data-k="kK"></span><h2 data-k="kH"></h2><p class="sub" data-k="kS"></p>
+  <div class="acts"><button class="btn s" type="button" id="copy" data-k="copy"></button><a class="btn o" href="https://www.linkedin.com/in/yasser-alsaqabi" target="_blank" rel="noopener">LinkedIn</a></div>
+ </div>
+ <div>
+  <button class="flip" id="flip" type="button" aria-label="Flip card">
+   <div class="inner">
+    <div class="face front"><div class="t"><b>YA</b><small>HR · CIPD L5</small></div><div><h4 data-k="name"></h4><p data-k="cardR"></p></div></div>
+    <div class="face back">
+     <div><svg class="i"><use href="#mail"/></svg>yaalsaqabi@gmail.com</div>
+     <div><svg class="i"><use href="#phone"/></svg>+966 552 655 676</div>
+     <div><svg class="i"><use href="#in"/></svg>linkedin.com/in/yasser-alsaqabi</div>
+    </div>
+   </div>
+  </button>
+  <span class="hint" data-k="hint"></span>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span data-k="foot"></span><a href="#top" data-k="back"></a></div></footer>
+
+<script>
+{
+const T={
+en:{dir:'ltr',btn:'عربي',title:'Yasser Alsaqabi — HR File',
+ nav:[['#toolkit','Toolkit'],['#cases','Case handling'],['#experience','Experience'],['#credentials','Credentials'],['#contact','Contact']],
+ name:'Yasser Alsaqabi',n1:'Yasser',n2:'Alsaqabi',file:'Personnel file · Open to HR Business Partner roles',
+ role:'HR Specialist — Employee Relations & HR Operations',
+ lead:'CIPD Level 5 qualified, with 3+ years handling the real work of HR: employee cases, payroll and entitlements, Saudi Labor Law and the reports management relies on — for a workforce of around 1,300 at a leading private hospital.',
+ cta1:'Open the file',cta2:'Contact me',
+ dc1:'Employment contract',dc3:'Payslip',p1:'Basic salary',p2:'Allowances',p3:'Deductions',p4:'Net pay',paid:'PAID',idr:'Employee Relations',eos:'End of service',
+ tick:['Employee Relations','Payroll & Entitlements','Saudi Labor Law','Qiwa','Oracle HR','Jisr','HR Dashboards','Conflict Resolution','CIPD Level 5','Engagement & Retention'],
+ nK:'By the numbers',nH:'HR at real scale',nS:'Figures from my roles so far.',
+ nums:[[1300,'+','Employees I support as their HR point of contact'],[350,'+','Employees whose attendance I monitored for payroll'],[3,'+','Years of hands-on HR experience'],[4,'','Roles — from supervisor to HR specialist']],
+ bK:'HR toolkit',bH:'What I handle, day to day',bS:'The core of the HR desk — people, pay, law and data.',
+ b1t:'Employee relations',b1p:'The first call for employees and their managers — grievances, conflict resolution and fair, consistent decisions.',
+ ch1:'My salary entitlement looks wrong',ch2:'Checking with payroll & finance now',ch3:'Resolved — thank you!',
+ b2t:'Saudi Labor Law',b2p:'Advising managers on disciplinary procedures so every decision is fair and compliant.',
+ b3t:'HR data & dashboards',b3p:'Consolidated reports on promotions, salary, manager changes and Qiwa updates.',
+ b4t:'Payroll & entitlements',b4p:'Salary, attendance and end-of-service cases closed fast, with fewer escalations.',
+ b5t:'Engagement & retention',b5p:'Engagement programs, feedback initiatives and policy input that keep people.',
+ b6t:'HR systems & automation',b6p:'Streamlined and automated HR records — data-entry time cut significantly.',jisr:'Jisr',qiwa:'Qiwa',
+ fK:'Case handling',fH:'How an employee case gets closed',fS:'The path a payroll or entitlement issue takes on my desk.',
+ flow:[['inbox','Case received','An employee or manager raises a payroll, salary or entitlement issue.'],['link','Coordinate','Work it through with payroll and finance.'],['scale','Advise','Guide the manager in line with Saudi Labor Law.'],['check','Close','Resolve quickly to cut escalations.'],['chart','Report','Feed the outcome into management reports.']],
+ closed:'CLOSED',tk:'Fair · Compliant · Documented',
+ xK:'Experience',xH:'Career file',xS:'Open each tab to see the role.',
+ jobs:[
+  {now:1,y:'2023 – Now',t:'Employee Relations Specialist',o:'Dr. Sulaiman Al-Habib Hospital',c:'Buraydah',w:'Oct 2023 – Present',f:['Employee relations','Payroll','Labor Law','Dashboards','Oracle HR','Jisr'],b:[
+   'HR point of contact for a workforce of around 1,300 employees and their line managers.',
+   'Resolve payroll, salary and end-of-service entitlement issues with payroll and finance — closing cases quickly and reducing escalations.',
+   'Advise managers on disciplinary procedures, conflict resolution and Saudi Labor Law to ensure fair and compliant decisions.',
+   'Significantly reduced data-entry time by streamlining and automating HR records.',
+   'Built consolidated HR reports and dashboards (promotions, salary changes, line manager changes, Qiwa updates) to support management decisions.',
+   'Coordinate engagement programs and feedback initiatives; contribute to policies that support satisfaction and retention.']},
+  {y:'2023',t:'Payroll Specialist',o:'Jouna Factory',c:'Buraydah',w:'Feb 2023 – Aug 2023',f:['Payroll','Attendance','Onboarding','Final settlements'],b:[
+   'Monitored attendance for 350+ employees, ensuring payroll accuracy and compliance.',
+   'Processed final settlements, clearances and exit procedures.',
+   'Coordinated interviews, onboarded new hires into the HR system and prepared weekly schedules.']},
+  {y:'2021 – 2023',t:'Customer Service Officer',o:'MUVI Cinema',c:'Buraydah',w:'May 2021 – Feb 2023',f:['HR records','Attendance reporting'],b:[
+   'Managed employee system registration and sent weekly attendance reports to head office.',
+   'Acted as the link between head office and site employees while serving 1,000+ customers daily.']},
+  {y:'2020',t:'Supervisor',o:'Mhab Food Company',c:'Riyadh',w:'Jan 2020 – Jan 2021',f:['Team leadership','Training','Compliance'],b:[
+   'Supervised and trained staff; oversaw daily operations, inventory and service quality.',
+   'Ensured compliance with company policies, health regulations and safety standards.']}],
+ lw:'Period',ll:'Location',lf:'Focus',now:'Current',
+ sK:'Skills',sH:'Hard skills. People skills.',sS:'Both sides of the job.',
+ sk:[['Technical',['Employee Relations & Grievance Handling','Payroll & Entitlements','Saudi Labor Law & Qiwa','HR Data, Reporting & Dashboards','HRIS (Oracle HR, Jisr)','HR Operations & Process Improvement']],['Professional',['Advising Line Managers','Stakeholder Management','Conflict Resolution','Negotiation','Decision Making','Emotional Intelligence']]],
+ cK:'Credentials',cH:'Certified in HR',cS:'An international professional qualification on top of an HR degree.',
+ ceY:'2025 · CIPD',ceT:'CIPD Level 5 Diploma in Human Resource Management',ceP:'Internationally recognised HR qualification, with Associate Membership of the Chartered Institute of Personnel and Development.',ceN:'Membership No. 89015156',
+ books:[['2024','Bachelor’s in Human Resources Management','Buraydah College · Buraydah'],['2020','Diploma in Human Resources Management','Qassim University · Buraydah']],
+ lng:[['Arabic','native'],['English','proficient']],
+ kK:'Contact',kH:'Let’s work together',kS:'Open to HR Business Partner roles and conversations about employee relations, payroll and HR data.',
+ copy:'Copy email',copied:'Email copied ✓',cardR:'HR Specialist · Employee Relations',hint:'Tap the card to flip it',
+ foot:'© 2026 Yasser Alsaqabi · Riyadh, Saudi Arabia',back:'Back to top ↑'},
+ar:{dir:'rtl',btn:'English',title:'ياسر الصقعبي — ملف الموارد البشرية',
+ nav:[['#toolkit','الأدوات'],['#cases','معالجة الحالات'],['#experience','الخبرات'],['#credentials','الشهادات'],['#contact','التواصل']],
+ name:'ياسر الصقعبي',n1:'ياسر',n2:'الصقعبي',file:'ملف موظف · متاح لفرص شريك أعمال الموارد البشرية',
+ role:'أخصائي موارد بشرية — علاقات الموظفين وعمليات الموارد البشرية',
+ lead:'حاصل على CIPD المستوى الخامس، وبخبرة تتجاوز 3 سنوات في صميم عمل الموارد البشرية: حالات الموظفين، والرواتب والمستحقات، ونظام العمل السعودي، والتقارير التي تعتمد عليها الإدارة، لقرابة 1,300 موظف في مستشفى خاص رائد.',
+ cta1:'افتح الملف',cta2:'تواصل معي',
+ dc1:'عقد عمل',dc3:'مسير راتب',p1:'الراتب الأساسي',p2:'البدلات',p3:'الاستقطاعات',p4:'صافي الراتب',paid:'مدفوع',idr:'علاقات الموظفين',eos:'نهاية الخدمة',
+ tick:['علاقات الموظفين','الرواتب والمستحقات','نظام العمل السعودي','قوى','Oracle HR','جسر','لوحات الموارد البشرية','حل النزاعات','CIPD المستوى الخامس','المشاركة والاستبقاء'],
+ nK:'بالأرقام',nH:'موارد بشرية على نطاق حقيقي',nS:'أرقام من وظائفي حتى الآن.',
+ nums:[[1300,'+','موظف أخدمهم كنقطة تواصل في الموارد البشرية'],[350,'+','موظفًا تابعت حضورهم لضبط الرواتب'],[3,'+','سنوات خبرة عملية في الموارد البشرية'],[4,'','وظائف، من مشرف إلى أخصائي موارد بشرية']],
+ bK:'أدوات العمل',bH:'ماذا أدير يوميًا',bS:'جوهر مكتب الموارد البشرية: الناس، والرواتب، والنظام، والبيانات.',
+ b1t:'علاقات الموظفين',b1p:'أول من يتواصل معه الموظفون ومدراؤهم: التظلمات وحل النزاعات وقرارات عادلة ومتسقة.',
+ ch1:'مستحقاتي في الراتب فيها خطأ',ch2:'أراجعها الآن مع الرواتب والمالية',ch3:'انحلّت، شكرًا!',
+ b2t:'نظام العمل السعودي',b2p:'مشورة المدراء في الإجراءات التأديبية لتكون كل القرارات عادلة ومتوافقة.',
+ b3t:'بيانات ولوحات الموارد البشرية',b3p:'تقارير موحدة للترقيات وتغييرات الرواتب والمدراء وتحديثات قوى.',
+ b4t:'الرواتب والمستحقات',b4p:'إغلاق حالات الرواتب والحضور ونهاية الخدمة بسرعة وتصعيد أقل.',
+ b5t:'المشاركة والاستبقاء',b5p:'برامج المشاركة وقياس الرأي والمساهمة في سياسات تحافظ على الموظفين.',
+ b6t:'الأنظمة والأتمتة',b6p:'تنظيم سجلات الموارد البشرية وأتمتتها، وتقليص وقت إدخال البيانات بشكل ملحوظ.',jisr:'جسر',qiwa:'قوى',
+ fK:'معالجة الحالات',fH:'كيف تُغلق حالة الموظف',fS:'المسار الذي تمر به مشكلة رواتب أو مستحقات على مكتبي.',
+ flow:[['inbox','استلام الحالة','يرفع الموظف أو المدير مشكلة في الرواتب أو المستحقات.'],['link','التنسيق','معالجتها مع إدارتي الرواتب والمالية.'],['scale','المشورة','توجيه المدير وفق نظام العمل السعودي.'],['check','الإغلاق','حلها بسرعة لتقليل التصعيد.'],['chart','التقرير','إدراج النتيجة في تقارير الإدارة.']],
+ closed:'مغلقة',tk:'عادلة · متوافقة · موثّقة',
+ xK:'الخبرات',xH:'الملف المهني',xS:'افتح كل تبويب لتشوف تفاصيل الوظيفة.',
+ jobs:[
+  {now:1,y:'2023 – الآن',t:'أخصائي علاقات موظفين',o:'مستشفى د. سليمان الحبيب',c:'بريدة',w:'أكتوبر 2023 – حتى الآن',f:['علاقات الموظفين','الرواتب','نظام العمل','لوحات المعلومات','Oracle HR','جسر'],b:[
+   'نقطة التواصل في الموارد البشرية لقرابة 1,300 موظف ومدرائهم المباشرين.',
+   'معالجة مشكلات الرواتب والمستحقات ونهاية الخدمة بالتنسيق مع الرواتب والمالية، وإغلاق الحالات بسرعة وتقليل التصعيد.',
+   'تقديم المشورة للمدراء في الإجراءات التأديبية وحل النزاعات ونظام العمل السعودي لضمان قرارات عادلة ومتوافقة.',
+   'تقليص وقت إدخال البيانات بشكل ملحوظ عبر تنظيم سجلات الموارد البشرية وأتمتتها.',
+   'بناء تقارير ولوحات معلومات موحدة (الترقيات، تغييرات الرواتب، تغيير المدير المباشر، تحديثات قوى) لدعم قرارات الإدارة.',
+   'تنسيق برامج المشاركة ومبادرات قياس الرأي، والمساهمة في سياسات تدعم رضا الموظفين واستبقاءهم.']},
+  {y:'2023',t:'أخصائي رواتب',o:'مصنع جونة',c:'بريدة',w:'فبراير 2023 – أغسطس 2023',f:['الرواتب','الحضور','التهيئة','التسويات النهائية'],b:[
+   'متابعة حضور أكثر من 350 موظفًا لضمان دقة الرواتب وتوافقها.',
+   'إعداد التسويات النهائية وإخلاءات الطرف وإجراءات إنهاء الخدمة.',
+   'تنسيق المقابلات وتهيئة الموظفين الجدد في النظام، وإعداد جداول العمل الأسبوعية.']},
+  {y:'2021 – 2023',t:'موظف خدمة عملاء',o:'موفي سينما',c:'بريدة',w:'مايو 2021 – فبراير 2023',f:['سجلات الموظفين','تقارير الحضور'],b:[
+   'تسجيل الموظفين في النظام ورفع تقارير الحضور الأسبوعية للمكتب الرئيسي.',
+   'حلقة وصل بين المكتب الرئيسي وموظفي الموقع مع خدمة أكثر من 1,000 عميل يوميًا.']},
+  {y:'2020',t:'مشرف',o:'شركة مهاب للأغذية',c:'الرياض',w:'يناير 2020 – يناير 2021',f:['قيادة الفريق','التدريب','الامتثال'],b:[
+   'الإشراف على الموظفين وتدريبهم ومتابعة العمليات اليومية والمخزون وجودة الخدمة.',
+   'ضمان الالتزام بسياسات الشركة والاشتراطات الصحية ومعايير السلامة.']}],
+ lw:'الفترة',ll:'الموقع',lf:'التركيز',now:'حالية',
+ sK:'المهارات',sH:'مهارات فنية. مهارات إنسانية.',sS:'جانبا العمل معًا.',
+ sk:[['مهارات فنية',['علاقات الموظفين ومعالجة التظلمات','الرواتب والمستحقات','نظام العمل السعودي ومنصة قوى','بيانات وتقارير ولوحات الموارد البشرية','أنظمة HRIS (Oracle HR، جسر)','عمليات الموارد البشرية وتحسين الإجراءات']],['مهارات مهنية',['تقديم المشورة للمدراء','إدارة أصحاب المصلحة','حل النزاعات','التفاوض','اتخاذ القرار','الذكاء العاطفي']]],
+ cK:'الشهادات',cH:'معتمد في الموارد البشرية',cS:'مؤهل مهني دولي فوق شهادة أكاديمية في الموارد البشرية.',
+ ceY:'2025 · CIPD',ceT:'دبلوم CIPD المستوى الخامس في إدارة الموارد البشرية',ceP:'مؤهل مهني معترف به دوليًا في الموارد البشرية، مع العضوية المشاركة في المعهد المعتمد للأفراد والتطوير.',ceN:'رقم العضوية 89015156',
+ books:[['2024','بكالوريوس إدارة الموارد البشرية','كلية بريدة · بريدة'],['2020','دبلوم إدارة الموارد البشرية','جامعة القصيم · بريدة']],
+ lng:[['العربية','اللغة الأم'],['الإنجليزية','إجادة جيدة']],
+ kK:'التواصل',kH:'خلنا نشتغل سوا',kS:'متاح لفرص شريك أعمال الموارد البشرية، وللحديث عن علاقات الموظفين والرواتب وبيانات الموارد البشرية.',
+ copy:'نسخ الإيميل',copied:'تم نسخ الإيميل ✓',cardR:'أخصائي موارد بشرية · علاقات الموظفين',hint:'اضغط على البطاقة لقلبها',
+ foot:'© 2026 ياسر الصقعبي · الرياض، المملكة العربية السعودية',back:'العودة للأعلى ↑'}
+};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ic=n=>`<svg class="i"><use href="#${n}"/></svg>`;
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let cur='en',job=0,counted=false;
+$('bc').innerHTML=[3,1,2,1,3,1,1,2,3,1,2,1,3,2,1].map(w=>`<i style="width:${w}px"></i><span style="width:${(w%2)+1}px"></span>`).join('');
+function fmt(n){return n.toLocaleString('en-US')}
+function count(){
+ if(counted)return;counted=true;
+ document.querySelectorAll('.num b').forEach(b=>{const to=+b.dataset.to,s=b.dataset.s;if(rm){b.textContent=(cur==='ar'?s:'')+fmt(to)+(cur==='ar'?'':s);return}
+  const t0=performance.now();const step=t=>{const p=Math.min(1,(t-t0)/1400),v=Math.round(to*(1-Math.pow(1-p,3)));b.textContent=(cur==='ar'?s:'')+fmt(v)+(cur==='ar'?'':s);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)});
+}
+function folder(d){
+ const j=d.jobs[job];
+ $('tabs').innerHTML=d.jobs.map((x,i)=>`<button class="tab" role="tab" type="button" aria-selected="${i===job}" data-i="${i}">${esc(x.o)}<small>${esc(x.y)}</small></button>`).join('');
+ $('folder').innerHTML=`<div><h3>${esc(j.t)}${j.now?`<span class="badge-now">${esc(d.now)}</span>`:''}</h3><p class="co">${esc(j.o)}</p><ul>${j.b.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>
+ <aside class="side"><div><small>${esc(d.lw)}</small><b>${esc(j.w)}</b></div><div><small>${esc(d.ll)}</small><b>${esc(j.c)}</b></div><div><small>${esc(d.lf)}</small><div class="tg">${j.f.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div></aside>`;
+ $('tabs').querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{job=+b.dataset.i;folder(T[cur])}));
+}
+function render(k){
+ const d=T[k];cur=k;const h=document.documentElement;h.lang=k;h.dir=d.dir;document.title=d.title;
+ $('lang').textContent=d.btn;
+ document.querySelectorAll('[data-k]').forEach(e=>{const v=d[e.dataset.k];if(v!=null)e.textContent=v});
+ $('links').innerHTML=d.nav.map(([a,l])=>`<a href="${a}">${esc(l)}</a>`).join('');
+ const tk=d.tick.map(x=>`<span>${esc(x)}</span>`).join('');$('track').innerHTML=tk+tk;
+ $('nums').innerHTML=d.nums.map(([n,s,l])=>`<div class="num"><b data-to="${n}" data-s="${s}">${counted||rm?(k==='ar'?s:'')+fmt(n)+(k==='ar'?'':s):'0'}</b><span>${esc(l)}</span></div>`).join('');
+ $('flow').innerHTML=d.flow.map(([i,t,p])=>`<div class="fs"><span class="ic">${ic(i)}</span><b>${esc(t)}</b><span>${esc(p)}</span></div>`).join('');
+ $('skw').innerHTML=d.sk.map(([t,a],n)=>`<div class="skc ${n?'b':'a'}"><h3>${esc(t)}</h3><ol>${a.map((x,i)=>`<li><i>${String(i+1).padStart(2,'0')}</i>${esc(x)}</li>`).join('')}</ol></div>`).join('');
+ $('books').innerHTML=d.books.map(([y,t,s])=>`<div class="book"><span class="sp">${esc(y)}</span><div><b>${esc(t)}</b><span>${esc(s)}</span></div></div>`).join('');
+ $('lng').innerHTML=d.lng.map(([a,b])=>`<span>${esc(a)} <i>· ${esc(b)}</i></span>`).join('');
+ folder(d);
+ try{localStorage.setItem('cv2lang',k)}catch(e){}
+}
+$('lang').addEventListener('click',()=>render(cur==='en'?'ar':'en'));
+$('flip').addEventListener('click',()=>$('flip').classList.toggle('on'));
+$('copy').addEventListener('click',async()=>{const b=$('copy');try{await navigator.clipboard.writeText('yaalsaqabi@gmail.com');b.textContent=T[cur].copied}catch(e){b.textContent='yaalsaqabi@gmail.com'}setTimeout(()=>b.textContent=T[cur].copy,2000)});
+let s='en';try{s=localStorage.getItem('cv2lang')||'en'}catch(e){}
+render(s==='ar'?'ar':'en');
+const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){count();io.disconnect()}},{threshold:.3});io.observe($('nums'));
+}
+</script>
+</body>
+</html>
