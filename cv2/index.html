@@ -260,10 +260,65 @@ h2.rv{translate:0 60px;filter:blur(8px);transition:opacity .9s ease,translate 1.
 .skc li.rv{translate:-30px 0}[dir=rtl] .skc li.rv{translate:30px 0}.skc li.rv.in{translate:0 0}
 .ticker{transition:transform .2s ease-out}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1!important;translate:none!important;clip-path:none!important}.minib i,.t4 .ln,.fs::after{transform:none!important}.bub,.pz i,.fs .ic,.ticket em{opacity:1!important;scale:1!important;translate:none!important}.ribbon{translate:none!important}}
+
+/* ===== recruiter sections ===== */
+.glance{margin-top:44px;background:#2b2531;color:#efe9e1;border-radius:28px;padding:clamp(22px,3.4vw,40px);display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:center;position:relative;overflow:hidden}
+.glance::before{content:"";position:absolute;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(200,169,106,.22),transparent 70%);inset-inline-end:-80px;top:-120px}
+.glance h3{margin:0 0 18px;font-size:22px;font-weight:900;display:flex;align-items:center;gap:10px}
+.glance h3 i{font-style:normal;font-size:12.5px;background:var(--sun);color:#26222b;border-radius:999px;padding:2px 10px}
+.gf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 24px}
+.gf div{border-bottom:1px solid rgba(255,255,255,.1);padding-bottom:10px}
+.gf small{display:block;color:#bcb2bd;font-weight:700;font-size:13px}
+.gf b{font-size:16px;line-height:1.4;display:block}
+.gb{display:grid;gap:10px;position:relative}
+.gb .btn{justify-content:center;width:100%}
+.gb .btn.w{background:#25d366;color:#0b2e17}
+.gb .btn.o{border-color:rgba(255,255,255,.3)}
+.why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.wy{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:clamp(22px,3vw,32px);position:relative;overflow:hidden;transition:opacity .9s ease,translate 1.1s cubic-bezier(.16,1,.3,1),box-shadow .3s;transition-delay:calc(var(--d,0)*110ms)}
+.wy:hover{box-shadow:0 24px 50px rgba(30,20,35,.12)}
+.wy .no{font-size:64px;line-height:1;font-weight:1000;color:var(--soft);position:absolute;inset-inline-end:22px;top:14px}
+.wy .ic{width:56px;height:56px;border-radius:18px;background:var(--blue);color:var(--sun);display:grid;place-items:center;margin-bottom:18px}
+.wy h3{margin:0 0 8px;font-size:22px;line-height:1.25;font-weight:900}
+.wy p{margin:0 0 16px;color:var(--mute)}
+.proof{display:flex;gap:10px;align-items:flex-start;background:var(--bg);border-radius:14px;padding:10px 14px;font-size:14.5px;font-weight:700}
+.proof em{font-style:normal;flex:none;color:#a8874a;font-weight:900}
+.imp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.im{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:clamp(20px,2.8vw,30px)}
+.im h3{margin:0 0 16px;font-size:20px;font-weight:900;line-height:1.3}
+.car{display:grid;gap:0;position:relative}
+.car>div{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;padding-bottom:14px;position:relative}
+.car>div:not(:last-child)::before{content:"";position:absolute;inset-inline-start:16px;top:34px;bottom:0;width:2px;background:var(--line)}
+.car i{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:900;font-size:13px;color:#fff}
+.car .c i{background:#b98b7e}.car .a i{background:var(--blue)}.car .r i{background:var(--sun);color:#26222b}
+.car small{display:block;font-weight:900;font-size:13px;color:var(--mute)}
+.car span{display:block;font-size:15.5px;line-height:1.55}
+.car .r span{font-weight:800}
+.im .car>div{opacity:0;translate:0 14px;transition:opacity .5s,translate .6s cubic-bezier(.16,1,.3,1)}
+.im.in .car>div{opacity:1;translate:0 0}
+.im.in .car .a{transition-delay:.35s}.im.in .car .r{transition-delay:.7s}
+.fit{display:grid;gap:10px}
+.fr{display:grid;grid-template-columns:44px minmax(0,.8fr) minmax(0,1.4fr);gap:16px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 20px}
+.fr svg{width:40px;height:40px}
+.fr circle{fill:var(--soft)}
+.fr path{fill:none;stroke:#a8874a;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:30;stroke-dashoffset:30;transition:stroke-dashoffset .6s ease;transition-delay:calc(var(--d,0)*110ms + .4s)}
+.fr.in path{stroke-dashoffset:0}
+.fr b{font-size:17px;line-height:1.35}
+.fr span{color:var(--mute);font-size:15px;line-height:1.55}
+.fitTop{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:18px}
+.meter{flex:1;min-width:200px;height:12px;border-radius:999px;background:var(--soft);overflow:hidden}
+.meter i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--blue),var(--sun));transform:scaleX(0);transform-origin:left;transition:transform 1.6s cubic-bezier(.16,1,.3,1) .3s}
+[dir=rtl] .meter i{transform-origin:right}
+.fitTop.in .meter i{transform:scaleX(1)}
+.fitTop b{font-weight:900}
+@media(max-width:860px){.glance,.why,.imp{grid-template-columns:1fr}.fr{grid-template-columns:40px minmax(0,1fr)}.fr span{grid-column:2}}
+@media(max-width:600px){.gf{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.im .car>div{opacity:1!important;translate:none!important}.fr path{stroke-dashoffset:0!important}.meter i{transform:none!important}}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M15.8 14.1c2.9.4 5.2 2.9 5.2 5.9"/></symbol>
  <symbol id="inbox" viewBox="0 0 24 24"><path d="M3 13h5l1.5 3h5L16 13h5"/><path d="M5.5 5h13L21 13v6H3v-6z"/></symbol>
  <symbol id="link" viewBox="0 0 24 24"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="m8.7 10.6 6.6-3.2M8.7 13.4l6.6 3.2"/></symbol>
  <symbol id="scale" viewBox="0 0 24 24"><path d="M12 3v17M6 21h12M4 7h16"/><path d="M7 7 4 14a3 3 0 0 0 6 0zM17 7l-3 7a3 3 0 0 0 6 0z"/></symbol>
@@ -294,7 +349,7 @@ h2.rv{translate:0 60px;filter:blur(8px);transition:opacity .9s ease,translate 1.
   <h1><span data-k="n1" style="color:#fff"></span><span data-k="n2"></span></h1>
   <p class="role" data-k="role"></p>
   <p class="lead" data-k="lead"></p>
-  <div class="ctas"><a class="btn s" href="#experience" data-k="cta1"></a><a class="btn o" href="#contact" data-k="cta2"></a></div>
+  <div class="ctas"><a class="btn s" href="#why" data-k="cta1"></a><a class="btn o" href="https://wa.me/966552655676" target="_blank" rel="noopener" data-k="cta2"></a></div>
  </div>
  <div class="stack" aria-hidden="true">
   <div class="doc d1"><h4><span data-k="dc1"></span><span>✎</span></h4><div class="ln"></div><div class="ln" style="width:90%"></div><div class="ln" style="width:75%"></div><div class="ln"></div><div class="ln" style="width:60%"></div><div class="ln" style="width:85%"></div>
@@ -318,6 +373,20 @@ h2.rv{translate:0 60px;filter:blur(8px);transition:opacity .9s ease,translate 1.
 <section class="band" id="numbers"><div class="wrap">
  <span class="kick" data-k="nK"></span><h2 data-k="nH"></h2><p class="sub" data-k="nS"></p>
  <div class="nums" id="nums"></div>
+ <div class="glance" id="glance">
+  <div><h3><span data-k="gT"></span><i data-k="gTag"></i></h3><div class="gf" id="gf"></div></div>
+  <div class="gb"><a class="btn w" href="https://wa.me/966552655676" target="_blank" rel="noopener" data-k="wa"></a><button class="btn s" type="button" id="copySum" data-k="cs"></button><a class="btn o" href="mailto:yaalsaqabi@gmail.com">yaalsaqabi@gmail.com</a></div>
+ </div>
+</div></section>
+
+<section class="band" id="why" style="padding-top:0"><div class="wrap">
+ <span class="kick" data-k="wK"></span><h2 data-k="wH"></h2><p class="sub" data-k="wS"></p>
+ <div class="why" id="whyg"></div>
+</div></section>
+
+<section class="band" id="impact" style="padding-top:0"><div class="wrap">
+ <span class="kick" data-k="iK"></span><h2 data-k="iH"></h2><p class="sub" data-k="iS"></p>
+ <div class="imp" id="impg"></div>
 </div></section>
 
 <section class="band" id="toolkit" style="padding-top:0"><div class="wrap">
@@ -330,6 +399,12 @@ h2.rv{translate:0 60px;filter:blur(8px);transition:opacity .9s ease,translate 1.
   <article class="tile t5"><h3 data-k="b5t"></h3><p data-k="b5p"></p><div class="art"><div class="pz"><i class="b"></i><i></i><i class="f"></i><i></i><i class="b"></i><i></i><i class="f"></i><i></i><i class="b"></i></div></div></article>
   <article class="tile t6"><div><h3 data-k="b6t"></h3><p data-k="b6p"></p></div><div class="sysl"><span><b>OR</b>Oracle HR</span><span><b>JS</b><span data-k="jisr" style="all:unset"></span></span><span><b>QW</b><span data-k="qiwa" style="all:unset"></span></span></div></article>
  </div>
+</div></section>
+
+<section class="band" id="fit" style="padding-top:0"><div class="wrap">
+ <span class="kick" data-k="fK2"></span><h2 data-k="fH2"></h2><p class="sub" data-k="fS2"></p>
+ <div class="fitTop" id="fitTop"><b data-k="fM"></b><span class="meter"><i></i></span><b>6 / 6</b></div>
+ <div class="fit" id="fitg"></div>
 </div></section>
 
 <section class="band dark" id="cases"><div class="wrap">
@@ -365,7 +440,7 @@ h2.rv{translate:0 60px;filter:blur(8px);transition:opacity .9s ease,translate 1.
 <section class="band contact" id="contact"><div class="wrap">
  <div>
   <span class="kick" data-k="kK"></span><h2 data-k="kH"></h2><p class="sub" data-k="kS"></p>
-  <div class="acts"><button class="btn s" type="button" id="copy" data-k="copy"></button><a class="btn o" href="https://www.linkedin.com/in/yasser-alsaqabi" target="_blank" rel="noopener">LinkedIn</a></div>
+  <div class="acts"><button class="btn s" type="button" id="copy" data-k="copy"></button><a class="btn o" href="https://wa.me/966552655676" target="_blank" rel="noopener" data-k="wa"></a><a class="btn o" href="https://www.linkedin.com/in/yasser-alsaqabi" target="_blank" rel="noopener">LinkedIn</a></div>
  </div>
  <div>
   <button class="flip" id="flip" type="button" aria-label="Flip card">
@@ -389,11 +464,28 @@ h2.rv{translate:0 60px;filter:blur(8px);transition:opacity .9s ease,translate 1.
 {
 const T={
 en:{dir:'ltr',btn:'عربي',title:'Yasser Alsaqabi — HR File',
- nav:[['#toolkit','Toolkit'],['#cases','Case handling'],['#experience','Experience'],['#credentials','Credentials'],['#contact','Contact']],
+ gT:'Recruiter quick view',gTag:'10-second scan',wa:'Message on WhatsApp',cs:'Copy profile summary',csd:'Summary copied ✓',
+ gl:[['Current role','Employee Relations Specialist'],['Employer','Dr. Sulaiman Al-Habib Hospital'],['HR experience','3+ years (since Feb 2023)'],['Workforce supported','~1,300 employees'],['Certification','CIPD Level 5 · Assoc CIPD'],['Education','Bachelor’s in HRM (2024)'],['Systems','Oracle HR · Jisr · Qiwa'],['Target role','HR Business Partner']],
+ sum:'Yasser Alsaqabi — HR Specialist (Employee Relations & HR Operations). 3+ years in HR; HR point of contact for ~1,300 employees at Dr. Sulaiman Al-Habib Hospital. CIPD Level 5 (Assoc CIPD), Bachelor’s in HRM. Saudi Labor Law, Qiwa, Oracle HR, Jisr. Target role: HR Business Partner. yaalsaqabi@gmail.com · +966 552 655 676',
+ wK:'Why hire me',wH:'Four reasons to put me on your shortlist',wS:'Each one is backed by my actual record — not adjectives.',
+ why:[['users','Already proven at scale','I am the HR point of contact for around 1,300 employees and their line managers — in a hospital, where HR mistakes are felt fast.','Dr. Sulaiman Al-Habib Hospital · 2023 – present'],
+      ['link','I’ve worked the whole lifecycle','Interviews, onboarding, attendance and payroll, employee relations, engagement, final settlements — I have done every stage hands-on.','Jouna Factory · Dr. Sulaiman Al-Habib Hospital'],
+      ['chart','I turn HR data into decisions','I built consolidated dashboards for management and automated HR records, cutting data-entry time significantly.','Promotions · salary changes · manager changes · Qiwa'],
+      ['check','Qualified — and still climbing','Earned my Bachelor’s (2024) and CIPD Level 5 (2025) while working full-time, and moved from supervisor to HR specialist across four roles.','CIPD Associate Member · No. 89015156']],
+ pr:'Proof',
+ iK:'Impact',iH:'Problems I’ve solved',iS:'Challenge, action, result — straight from my current and past roles.',
+ imp:[['Payroll & entitlement cases',['Payroll, salary and end-of-service issues risked escalating.','Worked each case directly with payroll and finance.','Cases closed quickly — with fewer escalations.']],
+      ['Slow manual HR records',['Manual data entry was slowing daily HR operations.','Streamlined and automated HR records.','Data-entry time cut significantly; daily operations faster.']],
+      ['Management visibility',['Management needed one clear view of workforce changes.','Built consolidated reports and dashboards — promotions, salary, line manager changes, Qiwa.','A clear view of the workforce for management decisions.']],
+      ['Fair, compliant decisions',['Managers facing disciplinary and conflict situations.','Advised on procedures, conflict resolution and Saudi Labor Law.','Decisions that are fair and compliant.']]],
+ car:['Challenge','Action','Result'],
+ fK2:'Role fit',fH2:'Ready for HR Business Partner',fS2:'What an HRBP role asks for, matched against what I already do.',fM:'Match',
+ fit:[['Advising line managers','Day-to-day advice on disciplinary procedures, conflict and Labor Law.'],['Employee relations','HR point of contact for ~1,300 employees.'],['Workforce data & insight','Consolidated dashboards that support management decisions.'],['Compliance','Saudi Labor Law and Qiwa — fair, compliant decisions.'],['Engagement & retention','Engagement programs, feedback initiatives and retention policies.'],['Professional standard','CIPD Level 5 Diploma, Associate Member.']],
+ nav:[['#why','Why me'],['#impact','Impact'],['#fit','Role fit'],['#experience','Experience'],['#contact','Contact']],
  name:'Yasser Alsaqabi',n1:'Yasser',n2:'Alsaqabi',file:'Personnel file · Open to HR Business Partner roles',
  role:'HR Specialist — Employee Relations & HR Operations',
- lead:'CIPD Level 5 qualified, with 3+ years handling the real work of HR: employee cases, payroll and entitlements, Saudi Labor Law and the reports management relies on — for a workforce of around 1,300 at a leading private hospital.',
- cta1:'Open the file',cta2:'Contact me',
+ lead:'The HR specialist managers call first. For around 1,300 hospital employees, I resolve payroll and entitlement cases, advise on Saudi Labor Law and turn HR data into reports management acts on. CIPD Level 5 qualified — and ready to step up as an HR Business Partner.',
+ cta1:'Why hire me',cta2:'WhatsApp me',
  dc1:'Employment contract',dc3:'Payslip',p1:'Basic salary',p2:'Allowances',p3:'Deductions',p4:'Net pay',paid:'PAID',idr:'Employee Relations',eos:'End of service',
  tick:['Employee Relations','Payroll & Entitlements','Saudi Labor Law','Qiwa','Oracle HR','Jisr','HR Dashboards','Conflict Resolution','CIPD Level 5','Engagement & Retention'],
  nK:'By the numbers',nH:'HR at real scale',nS:'Figures from my roles so far.',
@@ -439,11 +531,28 @@ en:{dir:'ltr',btn:'عربي',title:'Yasser Alsaqabi — HR File',
  copy:'Copy email',copied:'Email copied ✓',cardR:'HR Specialist · Employee Relations',hint:'Tap the card to flip it',
  foot:'© 2026 Yasser Alsaqabi · Riyadh, Saudi Arabia',back:'Back to top ↑'},
 ar:{dir:'rtl',btn:'English',title:'ياسر الصقعبي — ملف الموارد البشرية',
- nav:[['#toolkit','الأدوات'],['#cases','معالجة الحالات'],['#experience','الخبرات'],['#credentials','الشهادات'],['#contact','التواصل']],
+ gT:'نظرة سريعة لمسؤول التوظيف',gTag:'خلال 10 ثوانٍ',wa:'راسلني واتساب',cs:'نسخ ملخص الملف',csd:'تم نسخ الملخص ✓',
+ gl:[['الوظيفة الحالية','أخصائي علاقات موظفين'],['جهة العمل','مستشفى د. سليمان الحبيب'],['الخبرة في الموارد البشرية','+3 سنوات (منذ فبراير 2023)'],['حجم القوى العاملة','قرابة 1,300 موظف'],['الشهادة المهنية','CIPD المستوى الخامس · عضو مشارك'],['التعليم','بكالوريوس إدارة الموارد البشرية (2024)'],['الأنظمة','Oracle HR · جسر · قوى'],['الدور المستهدف','شريك أعمال الموارد البشرية']],
+ sum:'ياسر الصقعبي — أخصائي موارد بشرية (علاقات الموظفين وعمليات الموارد البشرية). خبرة +3 سنوات؛ نقطة التواصل لقرابة 1,300 موظف في مستشفى د. سليمان الحبيب. CIPD المستوى الخامس (عضو مشارك)، بكالوريوس إدارة الموارد البشرية. نظام العمل السعودي، قوى، Oracle HR، جسر. الدور المستهدف: شريك أعمال الموارد البشرية. yaalsaqabi@gmail.com · +966 552 655 676',
+ wK:'لماذا توظفني',wH:'أربعة أسباب تضعني في قائمتك القصيرة',wS:'كل سبب يثبته سجلي الفعلي، مو مجرد صفات.',
+ why:[['users','مُجرَّب على نطاق كبير','نقطة التواصل في الموارد البشرية لقرابة 1,300 موظف ومدرائهم، في مستشفى حيث يظهر أثر أي خطأ بسرعة.','مستشفى د. سليمان الحبيب · 2023 – الآن'],
+      ['link','اشتغلت على دورة الموظف كاملة','المقابلات، التهيئة، الحضور والرواتب، علاقات الموظفين، المشاركة، التسويات النهائية؛ كل مرحلة مارستها بنفسي.','مصنع جونة · مستشفى د. سليمان الحبيب'],
+      ['chart','أحوّل البيانات إلى قرارات','بنيت لوحات معلومات موحدة للإدارة، وأتمتت سجلات الموارد البشرية وقلّصت وقت الإدخال بشكل ملحوظ.','الترقيات · تغييرات الرواتب · تغيير المدراء · قوى'],
+      ['check','مؤهل وما زلت أصعد','حصلت على البكالوريوس (2024) وCIPD المستوى الخامس (2025) وأنا على رأس العمل، وتدرجت من مشرف إلى أخصائي موارد بشرية عبر أربع وظائف.','عضو مشارك في CIPD · رقم 89015156']],
+ pr:'الإثبات',
+ iK:'الأثر',iH:'مشكلات حللتها',iS:'التحدي، الإجراء، النتيجة؛ من وظيفتي الحالية والسابقة.',
+ imp:[['حالات الرواتب والمستحقات',['مشكلات الرواتب ونهاية الخدمة كانت معرضة للتصعيد.','عالجت كل حالة مباشرة مع الرواتب والمالية.','إغلاق الحالات بسرعة وتصعيد أقل.']],
+      ['سجلات يدوية بطيئة',['الإدخال اليدوي كان يبطئ العمليات اليومية.','نظّمت سجلات الموارد البشرية وأتمتتها.','وقت إدخال أقل بشكل ملحوظ وعمليات يومية أسرع.']],
+      ['رؤية الإدارة',['الإدارة تحتاج صورة واضحة وموحدة لتغييرات القوى العاملة.','بنيت تقارير ولوحات موحدة: الترقيات، الرواتب، تغيير المدراء، قوى.','رؤية واضحة للقوى العاملة تدعم قرارات الإدارة.']],
+      ['قرارات عادلة ومتوافقة',['مدراء يواجهون حالات تأديبية ونزاعات.','قدمت المشورة في الإجراءات وحل النزاعات ونظام العمل السعودي.','قرارات عادلة ومتوافقة مع النظام.']]],
+ car:['التحدي','الإجراء','النتيجة'],
+ fK2:'التوافق مع الدور',fH2:'جاهز لدور شريك أعمال الموارد البشرية',fS2:'ما يتطلبه دور شريك الأعمال، مقابل ما أمارسه فعليًا.',fM:'التوافق',
+ fit:[['تقديم المشورة للمدراء','مشورة يومية في الإجراءات التأديبية والنزاعات ونظام العمل.'],['علاقات الموظفين','نقطة التواصل لقرابة 1,300 موظف.'],['بيانات ورؤى القوى العاملة','لوحات معلومات موحدة تدعم قرارات الإدارة.'],['الامتثال','نظام العمل السعودي وقوى؛ قرارات عادلة ومتوافقة.'],['المشاركة والاستبقاء','برامج المشاركة وقياس الرأي وسياسات الاستبقاء.'],['المعيار المهني','دبلوم CIPD المستوى الخامس، عضو مشارك.']],
+ nav:[['#why','لماذا أنا'],['#impact','الأثر'],['#fit','التوافق'],['#experience','الخبرات'],['#contact','التواصل']],
  name:'ياسر الصقعبي',n1:'ياسر',n2:'الصقعبي',file:'ملف موظف · متاح لفرص شريك أعمال الموارد البشرية',
  role:'أخصائي موارد بشرية — علاقات الموظفين وعمليات الموارد البشرية',
- lead:'حاصل على CIPD المستوى الخامس، وبخبرة تتجاوز 3 سنوات في صميم عمل الموارد البشرية: حالات الموظفين، والرواتب والمستحقات، ونظام العمل السعودي، والتقارير التي تعتمد عليها الإدارة، لقرابة 1,300 موظف في مستشفى خاص رائد.',
- cta1:'افتح الملف',cta2:'تواصل معي',
+ lead:'أخصائي الموارد البشرية الذي يتصل به المدراء أولًا. لقرابة 1,300 موظف في المستشفى، أعالج حالات الرواتب والمستحقات، وأقدم المشورة في نظام العمل السعودي، وأحوّل بيانات الموارد البشرية إلى تقارير تبني عليها الإدارة قراراتها. حاصل على CIPD المستوى الخامس، وجاهز للانتقال إلى دور شريك أعمال الموارد البشرية.',
+ cta1:'لماذا توظفني',cta2:'راسلني واتساب',
  dc1:'عقد عمل',dc3:'مسير راتب',p1:'الراتب الأساسي',p2:'البدلات',p3:'الاستقطاعات',p4:'صافي الراتب',paid:'مدفوع',idr:'علاقات الموظفين',eos:'نهاية الخدمة',
  tick:['علاقات الموظفين','الرواتب والمستحقات','نظام العمل السعودي','قوى','Oracle HR','جسر','لوحات الموارد البشرية','حل النزاعات','CIPD المستوى الخامس','المشاركة والاستبقاء'],
  nK:'بالأرقام',nH:'موارد بشرية على نطاق حقيقي',nS:'أرقام من وظائفي حتى الآن.',
@@ -519,11 +628,17 @@ function render(k){
  $('skw').innerHTML=d.sk.map(([t,a],n)=>`<div class="skc ${n?'b':'a'}"><h3>${esc(t)}</h3><ol>${a.map((x,i)=>`<li><i>${String(i+1).padStart(2,'0')}</i>${esc(x)}</li>`).join('')}</ol></div>`).join('');
  $('books').innerHTML=d.books.map(([y,t,s])=>`<div class="book"><span class="sp">${esc(y)}</span><div><b>${esc(t)}</b><span>${esc(s)}</span></div></div>`).join('');
  $('lng').innerHTML=d.lng.map(([a,b])=>`<span>${esc(a)} <i>· ${esc(b)}</i></span>`).join('');
+ $('gf').innerHTML=d.gl.map(([a,b])=>`<div><small>${esc(a)}</small><b>${esc(b)}</b></div>`).join('');
+ $('whyg').innerHTML=d.why.map(([i,t,p,pf],n)=>`<article class="wy"><span class="no">0${n+1}</span><div class="ic">${ic(i)}</div><h3>${esc(t)}</h3><p>${esc(p)}</p><div class="proof"><em>${esc(d.pr)}</em><span>${esc(pf)}</span></div></article>`).join('');
+ const cls=['c','a','r'];
+ $('impg').innerHTML=d.imp.map(([t,a])=>`<article class="im"><h3>${esc(t)}</h3><div class="car">${a.map((x,i)=>`<div class="${cls[i]}"><i>${['!','→','✓'][i]}</i><div><small>${esc(d.car[i])}</small><span>${esc(x)}</span></div></div>`).join('')}</div></article>`).join('');
+ $('fitg').innerHTML=d.fit.map(([a,b])=>`<div class="fr"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20"/><path d="m12 20.5 5.5 5.5L28 15"/></svg><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join('');
  folder(d);
  try{localStorage.setItem('cv2lang',k)}catch(e){}
 }
 $('lang').addEventListener('click',()=>render(cur==='en'?'ar':'en'));
 $('flip').addEventListener('click',()=>$('flip').classList.toggle('on'));
+$('copySum').addEventListener('click',async()=>{const b=$('copySum');try{await navigator.clipboard.writeText(T[cur].sum);b.textContent=T[cur].csd}catch(e){b.textContent='✗'}setTimeout(()=>b.textContent=T[cur].cs,2200)});
 $('copy').addEventListener('click',async()=>{const b=$('copy');try{await navigator.clipboard.writeText('yaalsaqabi@gmail.com');b.textContent=T[cur].copied}catch(e){b.textContent='yaalsaqabi@gmail.com'}setTimeout(()=>b.textContent=T[cur].copy,2000)});
 let s='en';try{s=localStorage.getItem('cv2lang')||'en'}catch(e){}
 render(s==='ar'?'ar':'en');
@@ -534,7 +649,7 @@ const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.tar
 function tag(sel,stag){document.querySelectorAll(sel).forEach((el,i)=>{if(!el.classList.contains('rv')){el.classList.add('rv');if(stag)el.style.setProperty('--d',i%8)}})}
 function motion(){
  tag('.band .kick');tag('.band h2');tag('.band .sub');
- tag('.num',1);tag('.tile',1);tag('.fs',1);tag('.ticket');tag('.tabs');tag('.folder');
+ tag('.num',1);tag('.glance');tag('.wy',1);tag('.im',1);tag('.fitTop');tag('.fr',1);tag('.tile',1);tag('.fs',1);tag('.ticket');tag('.tabs');tag('.folder');
  document.querySelectorAll('.skc').forEach(c=>c.querySelectorAll('li').forEach((li,i)=>{if(!li.classList.contains('rv')){li.classList.add('rv');li.style.setProperty('--d',i)}}));
  tag('.skc',1);tag('.certf');tag('.book',1);tag('.lng span',1);tag('.flip');tag('.contact .acts');
  if(rm){document.querySelectorAll('.rv').forEach(e=>e.classList.add('in'));return}
