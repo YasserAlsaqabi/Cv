@@ -158,7 +158,7 @@ EP5 = {"name": "seera-hr-14", "badge": "يوميات دوّار وظيفة · ا
     {"dur": 3.4, "sfx": [(0.05, "ding")], "html": st('''
         <div style="height:120px"></div>
         <div class="h2 pop">وش كان شهرك الأصعب؟</div>
-        <div class="h3 gold pop" style="margin-top:10px">اكتبه بالتعليقات</div>''') .replace('</div>\n', '</div>\n', 1, 5)},
+        <div class="h3 gold pop" style="margin-top:10px">اكتبه بالتعليقات</div>''')},
     {"dur": 3.0, "sfx": [(0.05, "ding")], "html": end_card("", 5, 5).replace(
         '<div class="price">', '<div class="next slide"><div class="txt">مقاطع جديدة كل يوم</div></div><div class="price">')},
 ]}
