@@ -61,23 +61,38 @@ body{font-family:'Cairo','DejaVu Sans',sans-serif;direction:rtl;color:#fff;
 .doc{width:420px;height:540px;background:var(--cream);border-radius:26px;padding:50px 46px;box-shadow:0 30px 80px rgba(0,0,0,.4)}
 .doc i{display:block;height:22px;border-radius:12px;background:#d9d2c6;margin-bottom:26px}
 .doc i.t{background:var(--aub);width:60%;height:34px}
+.promise{position:absolute;top:244px;right:90px;left:130px;display:flex;justify-content:center}
+.promise span{font-size:30px;font-weight:700;color:var(--ink);background:var(--ch);padding:6px 26px;border-radius:40px}
+.codebox{width:100%;margin-top:44px;background:var(--cream);color:var(--ink);border-radius:36px;padding:26px 40px;text-align:center;border:4px dashed var(--ch)}
+.codebox .lab{font-size:36px;font-weight:800;color:#8a6d33}
+.codebox .code{font-size:96px;font-weight:900;letter-spacing:4px;line-height:1.2}
+.codebox .lab2{font-size:32px;font-weight:700;line-height:1.5}
 .count{font-size:150px;font-weight:900;color:var(--ch2);line-height:1}
 """
 
-def page(body, badge):
+def page(body, badge, promise=None):
     b = f'<div class="badge"><span>{badge}</span></div>' if badge else ""
+    if promise:  # small pinned line under the badge, e.g. "كود خصم 20% في آخر المقطع"
+        b += f'<div class="promise"><span>{promise}</span></div>'
     body = re.sub(r'<div style="height:\d+px"></div>', '<div style="height:50px"></div>', body)
     return f"<!doctype html><html lang='ar'><head><meta charset='utf-8'><style>{CSS}</style></head><body>{b}{body}</body></html>"
 
-def end_card(next_title, ep, total=None):
+def end_card(next_title, ep, total=None, code=None, valid=None, pct=20):
     nxt = (f'<div class="next slide"><div class="lab">الحلقة الجاية</div><div class="txt">{next_title}</div></div>'
            if next_title else "")
     return f'''<div class="stage end">
       <div class="h2 pop">تابع <span class="gold" style="unicode-bidi:isolate;direction:ltr;display:inline-block">@seera.hr</span></div>
       <div class="h3 dim pop" style="margin-top:10px">سلسلة يوميات دوّار وظيفة<br>الحلقة {ep}{(' من ' + str(total)) if total else ''}</div>
       {nxt}
-      <div class="price">سيرة ذاتية متوافقة مع ATS · عربي أو إنجليزي<br><b class="gold">49 ريال</b> · الرابط في البايو</div>
+      {code_box(code, valid, pct) if code else '<div class="price">سيرة ذاتية متوافقة مع ATS · عربي أو إنجليزي<br><b class="gold">49 ريال</b> · الرابط في البايو</div>'}
     </div>'''
+
+def code_box(code, valid=None, pct=20):
+    """Weekly discount code revealed only on the end card (rewards watching to the end)."""
+    v = f'<br>صالح لين {valid}' if valid else ""
+    return f'''<div class="codebox pop"><div class="lab">كملت للآخر؟ هذي لك</div>
+      <div class="code" style="unicode-bidi:isolate;direction:ltr">{code}</div>
+      <div class="lab2">خصم {pct}% على سيرتك · اكتبه في رابط البايو{v}</div></div>'''
 
 # ---------------- SFX ----------------
 def env(n, a=0.005, d=None):
@@ -138,7 +153,7 @@ def render(video):
     with sync_playwright() as p:
         br = p.chromium.launch(); pg = br.new_page(viewport={"width":1080,"height":1920})
         for bi, b in enumerate(beats):
-            html = page(b["html"], badge)
+            html = page(b["html"], badge, video.get("promise"))
             fdir = vd / f"b{bi:02d}"; fdir.mkdir(exist_ok=True)
             pg.set_content(html); pg.wait_for_timeout(150)
             nf = POP_FRAMES if b.get("anim", True) else 1
