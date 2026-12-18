@@ -2,6 +2,7 @@
 
 - `gen.py` — renders videos: HTML beats → PNG (Playwright) → mp4 per beat → concat + generated SFX (no music).
 - `series_ep1-5.py` — the scripts for episodes 1–5 of «يوميات دوّار وظيفة»; copy it as a template for new videos.
+- `series_ep22-35.py` — latest template (retention system: numbered hook, best item last, weekly code on the end card only; a beat can set "promise": None).
 - `Cairo.ttf` — Cairo variable font (SIL OFL, see Cairo-OFL.txt).
 - `state.json` — series episode counter.
 

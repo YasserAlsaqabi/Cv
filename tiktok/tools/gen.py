@@ -153,7 +153,7 @@ def render(video):
     with sync_playwright() as p:
         br = p.chromium.launch(); pg = br.new_page(viewport={"width":1080,"height":1920})
         for bi, b in enumerate(beats):
-            html = page(b["html"], badge, video.get("promise"))
+            html = page(b["html"], badge, b.get("promise", video.get("promise")))  # a beat can set "promise": None (e.g. end card)
             fdir = vd / f"b{bi:02d}"; fdir.mkdir(exist_ok=True)
             pg.set_content(html); pg.wait_for_timeout(150)
             nf = POP_FRAMES if b.get("anim", True) else 1
